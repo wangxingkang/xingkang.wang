@@ -35,6 +35,7 @@
 
 ## Web 与网络
 
+- [rustls](https://github.com/rustls/rustls) 用 Rust 实现的 TLS 库，支持 TLS 1.2 和 TLS 1.3
 - [reqwest](https://github.com/seanmonstar/reqwest) 易用且功能完备的 Rust HTTP 客户端，提供异步与阻塞接口，支持 JSON、表单与文件上传、重定向策略、代理、TLS、Cookie 存储及 WebAssembly
 - [Loco](https://github.com/loco-rs/loco) 受 Ruby on Rails 启发的 Rust Web 应用框架，基于 Axum 并强调约定优于配置，集成 ORM、控制器、模板视图、后台任务、定时调度、邮件与存储
 - [axum](https://github.com/tokio-rs/axum) 注重易用性与模块化的 Rust HTTP 路由与请求处理库，支持声明式请求提取，复用 Tower 中间件生态
@@ -87,13 +88,24 @@
 
 ## 文件与文档
 
+## 约束求解
+
+- [z3.rs](https://github.com/prove-rs/z3.rs) Z3 求解器的 Rust 绑定，可用于约束求解与形式化验证
+
 - [Typst](https://github.com/typst/typst) 基于 Rust 的标记式文档排版系统，内置脚本、数学公式与参考文献管理，支持增量编译，提供本地编译器和 CLI 将文档生成为 PDF
+
 - [xberg](https://github.com/xberg-io/xberg) 基于 Rust 的多格式文档解析引擎，由 Kreuzberg 演进而来，支持文本、表格、图像与元数据提取、OCR 和结构化输出，提供多语言绑定、CLI、REST API 与 MCP 服务
+
 - [fff.nvim](https://github.com/dmtrKovalenko/fff.nvim) 面向 AI 智能体、Neovim、Rust、C 及 NodeJS 的**速度最快、精度最高**的文件检索工具包
+
 - [calamine](https://github.com/tafia/calamine) 电子表格读取库
+
 - [anydoc](https://github.com/firecrawl/anydoc) 将 Word、PowerPoint、Excel、OpenDocument、RTF、EPUB、CSV 和 PDF 转换为干净的 Markdown，基于 Rust 构建，提供 Node.js 和 Python 绑定
+
 - [pdf-inspector](https://github.com/firecrawl/pdf-inspector) 快速 Rust PDF 分类与文本抽取库，可识别扫描件/文本型 PDF、生成 Markdown，并提供 Python、Node.js 与 WASM 绑定
+
 - [liteparse](https://github.com/run-llama/liteparse) Rust 文档解析库与命令行工具，提供 Node.js、Python 和 WASM 绑定
+
 - [RaTeX](https://github.com/erweixin/RaTeX) LaTeX 数学公式渲染器
 
 ## 系统与嵌入式

@@ -95,6 +95,7 @@
 
 ### 性能优化
 
+- [fast-anything](https://github.com/EL4CTEO/fast-anything) 分析 Python、Node.js 或 Ruby 应用的性能瓶颈，借助编程智能体将热点函数移植到 Rust，并验证行为一致性
 - [beasties](https://github.com/danielroe/beasties) 一个用于内联应用关键 CSS，并懒加载其余样式的库。
 - [fontaine](https://github.com/unjs/fontaine) 基于字体度量指标的自动字体回退
 - [lighthouse](https://github.com/GoogleChrome/lighthouse) 针对网页的自动化审核、性能指标检测与最佳实践校验

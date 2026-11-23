@@ -472,6 +472,7 @@ url: /awesome/ai.md
 
 ### 开发框架、定义标准与运行编排
 
+- [oar](https://github.com/botiverse/oar) Open Agent Runtime，为不同的智能体运行框架提供统一的编程接口
 - [gitagent](https://github.com/open-gitagent/gitagent) 一套**与框架无关、原生支持 Git**的 AI 智能体定义标准
 - [deer-flow](https://github.com/bytedance/deer-flow) 一款开源的超级智能代理框架，具备调研、编码与创作能力。借助沙箱、记忆体、工具集、技能库与子代理，它可处理耗时从数分钟到数小时不等的不同层级任务
 - [genkit](https://github.com/genkit-ai/genkit) 开源框架，用于使用 JavaScript、Go 和 Python 构建人工智能驱动的应用，由谷歌开发并在生产环境中使用
@@ -1076,6 +1077,7 @@ url: /awesome/vibe-coding.md
 
 ### 管理与评测
 
+- [skill-distill](https://github.com/sybil-solutions/skill-distill) 将成功的 Claude Code 或 Codex 会话提炼为可复用的 Skill，供开放权重模型复现任务
 - [skills-manager](https://github.com/xingkongliang/skills-manager) 一款轻量桌面应用，可在 Cursor、Claude Code、Codex、Copilot 等 15 余款开发工具间管理、同步和整理 AI 智能体技能
 - [skills](https://github.com/vercel-labs/skills) 开源智能体技能工具 — `npx skills`
 - [find-skills](https://github.com/vercel-labs/skills/tree/main/skills/find-skills) 当用户需要拓展功能时，可从开源生态中检索并安装专用智能体技能
@@ -4212,6 +4214,7 @@ url: /awesome/rust.md
 
 ## Web 与网络
 
+- [rustls](https://github.com/rustls/rustls) 用 Rust 实现的 TLS 库，支持 TLS 1.2 和 TLS 1.3
 - [reqwest](https://github.com/seanmonstar/reqwest) 易用且功能完备的 Rust HTTP 客户端，提供异步与阻塞接口，支持 JSON、表单与文件上传、重定向策略、代理、TLS、Cookie 存储及 WebAssembly
 - [Loco](https://github.com/loco-rs/loco) 受 Ruby on Rails 启发的 Rust Web 应用框架，基于 Axum 并强调约定优于配置，集成 ORM、控制器、模板视图、后台任务、定时调度、邮件与存储
 - [axum](https://github.com/tokio-rs/axum) 注重易用性与模块化的 Rust HTTP 路由与请求处理库，支持声明式请求提取，复用 Tower 中间件生态
@@ -4264,13 +4267,24 @@ url: /awesome/rust.md
 
 ## 文件与文档
 
+## 约束求解
+
+- [z3.rs](https://github.com/prove-rs/z3.rs) Z3 求解器的 Rust 绑定，可用于约束求解与形式化验证
+
 - [Typst](https://github.com/typst/typst) 基于 Rust 的标记式文档排版系统，内置脚本、数学公式与参考文献管理，支持增量编译，提供本地编译器和 CLI 将文档生成为 PDF
+
 - [xberg](https://github.com/xberg-io/xberg) 基于 Rust 的多格式文档解析引擎，由 Kreuzberg 演进而来，支持文本、表格、图像与元数据提取、OCR 和结构化输出，提供多语言绑定、CLI、REST API 与 MCP 服务
+
 - [fff.nvim](https://github.com/dmtrKovalenko/fff.nvim) 面向 AI 智能体、Neovim、Rust、C 及 NodeJS 的**速度最快、精度最高**的文件检索工具包
+
 - [calamine](https://github.com/tafia/calamine) 电子表格读取库
+
 - [anydoc](https://github.com/firecrawl/anydoc) 将 Word、PowerPoint、Excel、OpenDocument、RTF、EPUB、CSV 和 PDF 转换为干净的 Markdown，基于 Rust 构建，提供 Node.js 和 Python 绑定
+
 - [pdf-inspector](https://github.com/firecrawl/pdf-inspector) 快速 Rust PDF 分类与文本抽取库，可识别扫描件/文本型 PDF、生成 Markdown，并提供 Python、Node.js 与 WASM 绑定
+
 - [liteparse](https://github.com/run-llama/liteparse) Rust 文档解析库与命令行工具，提供 Node.js、Python 和 WASM 绑定
+
 - [RaTeX](https://github.com/erweixin/RaTeX) LaTeX 数学公式渲染器
 
 ## 系统与嵌入式
@@ -4769,6 +4783,7 @@ url: /awesome/desktop.md
 ### 截屏与录制
 
 - [Tendedero](https://github.com/alejandrobujan/tendedero) 原生 macOS 截图与录屏管理工具，将截图、录屏及复制的图片悬挂在屏幕顶部，支持快速复制、标注、预览与拖拽分享
+- [wl-screenrec](https://github.com/rosalyntg/wl-screenrec) 面向 wlroots 系 Wayland 合成器的高性能录屏工具，支持硬件编码
 - [macshot](https://github.com/sw33tLie/macshot) 功能齐全的原生 macOS 截屏录屏工具：支持标注批注、自动脱敏隐私信息、GIF 录制、OCR 图文识别 + 翻译、长滚屏截取、图片美化等诸多功能
 - [HushSnap](https://github.com/tcita/HushSnap) Windows 本地截屏与离线 OCR 工具，支持标注、脱敏和置顶
 - [Kiri](https://github.com/yuxino/Kiri) 跨平台本地截图、录屏与 OCR 工具，支持标注、二维码识别、GIF/MP4 导出和素材管理
@@ -5107,6 +5122,7 @@ url: /awesome/engineering.md
 
 ### 性能优化
 
+- [fast-anything](https://github.com/EL4CTEO/fast-anything) 分析 Python、Node.js 或 Ruby 应用的性能瓶颈，借助编程智能体将热点函数移植到 Rust，并验证行为一致性
 - [beasties](https://github.com/danielroe/beasties) 一个用于内联应用关键 CSS，并懒加载其余样式的库。
 - [fontaine](https://github.com/unjs/fontaine) 基于字体度量指标的自动字体回退
 - [lighthouse](https://github.com/GoogleChrome/lighthouse) 针对网页的自动化审核、性能指标检测与最佳实践校验
@@ -5709,6 +5725,7 @@ url: /awesome/ops.md
 
 ### 指标与链路
 
+- [CF-Server-Monitor](https://github.com/huilang-me/CF-Server-Monitor) 基于 Cloudflare Workers、D1 和 Durable Objects 的多服务器监控平台，支持实时指标、离线告警和历史数据查询
 - [prometheus](https://github.com/prometheus/prometheus) 开源系统监控
 - [netdata](https://github.com/netdata/netdata) 实时基础设施监控平台
 - [grafana](https://github.com/grafana/grafana) 开放、可组合的可观测性与数据可视化平台

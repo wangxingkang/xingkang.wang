@@ -211,6 +211,7 @@
 
 ### 指标与链路
 
+- [CF-Server-Monitor](https://github.com/huilang-me/CF-Server-Monitor) 基于 Cloudflare Workers、D1 和 Durable Objects 的多服务器监控平台，支持实时指标、离线告警和历史数据查询
 - [prometheus](https://github.com/prometheus/prometheus) 开源系统监控
 - [netdata](https://github.com/netdata/netdata) 实时基础设施监控平台
 - [grafana](https://github.com/grafana/grafana) 开放、可组合的可观测性与数据可视化平台

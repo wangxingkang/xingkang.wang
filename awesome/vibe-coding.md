@@ -163,6 +163,7 @@
 
 ### 管理与评测
 
+- [skill-distill](https://github.com/sybil-solutions/skill-distill) 将成功的 Claude Code 或 Codex 会话提炼为可复用的 Skill，供开放权重模型复现任务
 - [skills-manager](https://github.com/xingkongliang/skills-manager) 一款轻量桌面应用，可在 Cursor、Claude Code、Codex、Copilot 等 15 余款开发工具间管理、同步和整理 AI 智能体技能
 - [skills](https://github.com/vercel-labs/skills) 开源智能体技能工具 — `npx skills`
 - [find-skills](https://github.com/vercel-labs/skills/tree/main/skills/find-skills) 当用户需要拓展功能时，可从开源生态中检索并安装专用智能体技能
