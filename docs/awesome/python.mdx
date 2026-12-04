@@ -36,6 +36,7 @@
 
 ### 训练与评测
 
+- [TorchTitan](https://github.com/pytorch/torchtitan) 基于原生 PyTorch 的生成式 AI 模型分布式训练平台
 - [peft](https://github.com/huggingface/peft) 最先进的参数高效微调
 - [LlamaFactory](https://github.com/hiyouga/LlamaFactory) 面向 100+ LLM 与 VLM 的统一高效微调框架，提供零代码 CLI 与 Web UI
 - [datasets](https://github.com/huggingface/datasets) 最大的即用型 AI 模型数据集中心，配备快速、易用、高效的数据处理工具
