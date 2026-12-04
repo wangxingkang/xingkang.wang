@@ -605,6 +605,7 @@ url: /awesome/ai.md
 
 ### 研究与专业工作
 
+- [claude-seo](https://github.com/AgriciDaniel/claude-seo) 面向 Claude Code 的 SEO 技能包，覆盖技术 SEO、结构化数据、本地搜索优化及审计报告
 - [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) 原 claude-scientific-skills，面向研究、科学、工程、分析、金融与写作的智能体技能集
 - [last30days-skill](https://github.com/mvanhorn/last30days-skill) 一款 AI 智能体技能，可检索 Reddit、X、YouTube、黑客新闻、预测市场平台及全网任意主题信息，并整合输出有理有据的综合摘要
 - [academic-research-skills](https://github.com/Imbad0202/academic-research-skills) 适用于 Claude Code 的学术研究技能流程：调研 → 撰写 → 审阅 → 修改 → 定稿
@@ -1906,6 +1907,7 @@ url: /awesome/javascript.md
 
 ### 动画
 
+- [img-auto-parallax](https://github.com/antfu/img-auto-parallax) 可替代普通图片标签的 Web Component，在设备端为照片生成深度和视差效果
 - [ascii.rest](https://github.com/bas3line/ascii) TypeScript 编写的 ASCII 字符动画库，提供场景、文字横幅、加载动画与图表，支持 React、Next.js、Astro、原生 HTML、终端播放及动画 SVG 导出
 - [vap](https://github.com/Tencent/vap) VAP是企鹅电竞开发，用于播放特效动画的实现方案。具有高压缩率、硬件解码等优点。同时支持 iOS,Android,Web 平台
 - [gsap](https://github.com/greensock/GSAP) 面向现代 Web 的 JavaScript 动画库
@@ -3998,6 +4000,7 @@ url: /awesome/python.md
 
 ### 训练与评测
 
+- [TorchTitan](https://github.com/pytorch/torchtitan) 基于原生 PyTorch 的生成式 AI 模型分布式训练平台
 - [peft](https://github.com/huggingface/peft) 最先进的参数高效微调
 - [LlamaFactory](https://github.com/hiyouga/LlamaFactory) 面向 100+ LLM 与 VLM 的统一高效微调框架，提供零代码 CLI 与 Web UI
 - [datasets](https://github.com/huggingface/datasets) 最大的即用型 AI 模型数据集中心，配备快速、易用、高效的数据处理工具

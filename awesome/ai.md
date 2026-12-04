@@ -295,6 +295,7 @@
 
 ### 研究与专业工作
 
+- [claude-seo](https://github.com/AgriciDaniel/claude-seo) 面向 Claude Code 的 SEO 技能包，覆盖技术 SEO、结构化数据、本地搜索优化及审计报告
 - [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) 原 claude-scientific-skills，面向研究、科学、工程、分析、金融与写作的智能体技能集
 - [last30days-skill](https://github.com/mvanhorn/last30days-skill) 一款 AI 智能体技能，可检索 Reddit、X、YouTube、黑客新闻、预测市场平台及全网任意主题信息，并整合输出有理有据的综合摘要
 - [academic-research-skills](https://github.com/Imbad0202/academic-research-skills) 适用于 Claude Code 的学术研究技能流程：调研 → 撰写 → 审阅 → 修改 → 定稿
