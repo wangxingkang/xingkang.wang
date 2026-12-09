@@ -225,6 +225,7 @@
 ### 远程控制
 
 - [voxl](https://github.com/tembo/voxl) Rust 编写的浏览器远程桌面工具，通过 WebSocket 传输 H.264 并用 WebCodecs 解码，支持 Linux X11、macOS 和 Windows 桌面串流，以及远程输入、剪贴板、音频和文件传输
+- [CrossDesk](https://github.com/kunkundi/crossdesk) 支持通过浏览器访问的轻量级跨平台远程桌面软件
 - [rustdesk](https://github.com/rustdesk/rustdesk) 一款可自建托管的开源远程桌面应用
 - [scrcpy](https://github.com/Genymobile/scrcpy) 显示并控制你的安卓设备
 - [deskreen](https://github.com/pavlobu/deskreen) 将任意带有网页浏览器的设备变成电脑的副屏

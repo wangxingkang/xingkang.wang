@@ -78,6 +78,7 @@
 
 ### 音视频
 
+- [CHIMERA](https://github.com/jamesondh/chimera-vocal-synth) 在浏览器中运行的人声合成器，通过物理建模模拟声道，支持说话、演唱和口技节奏
 - [AutoPiano 3D](https://www.autopiano.cn/3d) 支持键盘和 MIDI 设备演奏的免费在线 3D 钢琴
 - [OpenCut](https://github.com/OpenCut-app/OpenCut) 开源版剪映平替
 - [flycut-caption](https://github.com/x007xyz/flycut-caption) 智能视频字幕裁剪工具
