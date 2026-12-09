@@ -5,12 +5,12 @@
 <title>桌面开发与应用 - 阿康酱</title>
 <script>{;const saved = localStorage.getItem('rspress-theme-appearance');const preferDark = window.matchMedia('(prefers-color-scheme: dark)').matches;const defaultTheme = 'auto';const theme = saved === 'light' || saved === 'dark' || saved === 'auto' ? saved : defaultTheme;const isDark = theme === 'auto' ? preferDark : theme === 'dark';document.documentElement.classList.toggle('dark', isDark);document.documentElement.classList.toggle('rp-dark', isDark);document.documentElement.style.colorScheme = isDark ? 'dark' : 'light';}</script>
 <link href="/static/css/styles.7ed07af40d.css" rel="stylesheet">
-<link rel="preload" href="/static/js/async/route-6405da275ae5.499a7b30a3.js" as="script">
+<link rel="preload" href="/static/js/async/route-6405da275ae5.cbcf38a154.js" as="script">
 <script defer src="/static/js/styles.b30b1ffd71.js"></script>
 <script defer src="/static/js/lib-react.3ad4ebfce5.js"></script>
 <script defer src="/static/js/lib-router.699e4dd5bf.js"></script>
 <script defer src="/static/js/4963.df04d5a19c.js"></script>
-<script defer src="/static/js/index.b9b9ba9ef1.js"></script>
+<script defer src="/static/js/index.9d6907e625.js"></script>
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="generator" content="Rspress v2.0.18">
 <link rel="icon" href="/rspress-icon.png">
@@ -238,6 +238,7 @@
 <h3 class="rp-toc-include" id="远程控制"><a href="#远程控制" class="rp-header-anchor rp-link" aria-hidden="true">#</a>远程控制</h3>
 <ul>
 <li><a href="https://github.com/tembo/voxl" target="_blank" rel="noopener noreferrer" class="rp-link">voxl</a> Rust 编写的浏览器远程桌面工具，通过 WebSocket 传输 H.264 并用 WebCodecs 解码，支持 Linux X11、macOS 和 Windows 桌面串流，以及远程输入、剪贴板、音频和文件传输</li>
+<li><a href="https://github.com/kunkundi/crossdesk" target="_blank" rel="noopener noreferrer" class="rp-link">CrossDesk</a> 支持通过浏览器访问的轻量级跨平台远程桌面软件</li>
 <li><a href="https://github.com/rustdesk/rustdesk" target="_blank" rel="noopener noreferrer" class="rp-link">rustdesk</a> 一款可自建托管的开源远程桌面应用</li>
 <li><a href="https://github.com/Genymobile/scrcpy" target="_blank" rel="noopener noreferrer" class="rp-link">scrcpy</a> 显示并控制你的安卓设备</li>
 <li><a href="https://github.com/pavlobu/deskreen" target="_blank" rel="noopener noreferrer" class="rp-link">deskreen</a> 将任意带有网页浏览器的设备变成电脑的副屏</li>

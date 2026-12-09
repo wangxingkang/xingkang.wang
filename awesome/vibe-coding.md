@@ -313,7 +313,7 @@
 - [Zeron](https://github.com/zeronsh/zeron) 本地优先的编程智能体管理客户端，统一控制 Claude Code、Codex、Cursor、Pi 等工具，提供 macOS、Windows 与 Linux 桌面端及 Linux 无头服务，可选登录以跨设备跟进和操作会话
 - [Happier](https://github.com/happier-dev/happier) 可自托管的跨设备编程智能体客户端与编排工作区，通过桌面、Web 和移动端管理 Claude Code、Codex、OpenCode、Pi 等会话，支持并行任务、远程审批、代码审查与会话内容端到端加密
 - [worktrunk](https://github.com/max-sixty/worktrunk) 一款用于管理 Git 工作树的命令行工具，专为并行 AI 智能体工作流打造
-- [herdr](https://github.com/ogulcancelik/herdr) 运行在终端中的智能体多路复用器
+- [herdr](https://github.com/herdrdev/herdr) 运行在终端中的智能体多路复用器
 - [Omnigent](https://github.com/omnigent-ai/omnigent) 跨智能体运行框架的统一编排工作区，可组合 Claude Code、Codex、Cursor、Pi 与自定义智能体，支持跨设备会话同步、实时协作、云沙箱及工具权限与审批策略
 - [multica](https://github.com/multica-ai/multica) 可自托管的编码智能体协作工作区，将 Claude Code、Codex 等 CLI 与人类成员纳入同一任务看板，支持任务分派、进度与阻塞追踪、执行日志、人工审查及技能复用
 - [buzz](https://github.com/block/buzz) 人机协作的工作空间
