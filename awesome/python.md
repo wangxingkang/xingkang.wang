@@ -95,6 +95,7 @@
 
 ## 网络与 Web
 
+- [f-ck\_data\_brokers](https://github.com/gary23w/f-ck_data_brokers) 自动向数据经纪商提交个人数据退出与删除请求的开源 Python 脚本
 - [scrapy](https://github.com/scrapy/scrapy) 一个快速、高级的 Python 网络爬取与抓取框架
 - [MediaCrawler](https://github.com/NanmiCoder/MediaCrawler) 自媒体平台爬虫
 - [tornado](https://github.com/tornadoweb/tornado) 网页框架与异步网络库

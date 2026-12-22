@@ -5,12 +5,12 @@
 <title>Rust - 阿康酱</title>
 <script>{;const saved = localStorage.getItem('rspress-theme-appearance');const preferDark = window.matchMedia('(prefers-color-scheme: dark)').matches;const defaultTheme = 'auto';const theme = saved === 'light' || saved === 'dark' || saved === 'auto' ? saved : defaultTheme;const isDark = theme === 'auto' ? preferDark : theme === 'dark';document.documentElement.classList.toggle('dark', isDark);document.documentElement.classList.toggle('rp-dark', isDark);document.documentElement.style.colorScheme = isDark ? 'dark' : 'light';}</script>
 <link href="/static/css/styles.7ed07af40d.css" rel="stylesheet">
-<link rel="preload" href="/static/js/async/route-86d71cb0f9e1.3f06967544.js" as="script">
+<link rel="preload" href="/static/js/async/route-86d71cb0f9e1.abca3efbbf.js" as="script">
 <script defer src="/static/js/styles.b30b1ffd71.js"></script>
 <script defer src="/static/js/lib-react.3ad4ebfce5.js"></script>
 <script defer src="/static/js/lib-router.699e4dd5bf.js"></script>
 <script defer src="/static/js/4963.df04d5a19c.js"></script>
-<script defer src="/static/js/index.6b3ed1e32b.js"></script>
+<script defer src="/static/js/index.c871e48323.js"></script>
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="generator" content="Rspress v2.0.18">
 <link rel="icon" href="/rspress-icon.png">
@@ -37,6 +37,7 @@
 </ul>
 <h2 class="rp-toc-include" id="ai-开发"><a href="#ai-开发" class="rp-header-anchor rp-link" aria-hidden="true">#</a>AI 开发</h2>
 <ul>
+<li><a href="https://github.com/realmorrisliu/openrouter-rs" target="_blank" rel="noopener noreferrer" class="rp-link">openrouter-rs</a> 提供类型安全接口的 OpenRouter Rust SDK</li>
 <li><a href="https://github.com/0xPlaygrounds/rig" target="_blank" rel="noopener noreferrer" class="rp-link">rig</a> 用 Rust 构建模块化、可扩展 LLM 应用的开发库，支持智能体工作流、多模型提供商和向量存储集成</li>
 <li><a href="https://github.com/jeremychone/rust-genai" target="_blank" rel="noopener noreferrer" class="rp-link">rust-genai</a> Rust 多提供商生成式 AI 客户端库，统一接入 OpenAI、Anthropic、Gemini、Ollama、DeepSeek、xAI 等模型服务</li>
 <li><a href="https://github.com/64bit/async-openai" target="_blank" rel="noopener noreferrer" class="rp-link">async-openai</a> 非官方 Rust 异步 OpenAI SDK，支持流式响应、WASM、Azure OpenAI 和 OpenAI 兼容服务</li>
@@ -64,6 +65,7 @@
 </ul>
 <h2 class="rp-toc-include" id="gui-与终端界面"><a href="#gui-与终端界面" class="rp-header-anchor rp-link" aria-hidden="true">#</a>GUI 与终端界面</h2>
 <ul>
+<li><a href="https://github.com/Smithay/smithay" target="_blank" rel="noopener noreferrer" class="rp-link">Smithay</a> 用于构建 Wayland 合成器的模块化 Rust 库，提供常用协议、协议扩展与合成器功能组件，并附带 Anvil 示例合成器</li>
 <li><a href="https://github.com/anomalyco/rune" target="_blank" rel="noopener noreferrer" class="rp-link">Rune (Anomaly)</a> 原生 GPU 渲染的 Rust UI 框架，支持 macOS、Windows、Linux 与 Web，内置文本、布局和弹簧动画，可无头渲染 PNG、导出元素树并执行脚本化输入，当前为预发布版本</li>
 <li><a href="https://github.com/longbridge/gpui-fast" target="_blank" rel="noopener noreferrer" class="rp-link">gpui-fast</a> 从 Zed GPUI 拆分的实验性性能优化分支，通过增量渲染复用未变化的视图、布局与文本测量，支持滚动缓存及 macOS、Linux、Windows 原生窗口内容合成</li>
 <li><a href="https://github.com/longbridge/gpui-kit" target="_blank" rel="noopener noreferrer" class="rp-link">gpui-kit</a> Rust GUI 组件，用于构建出色的跨平台桌面应用程序，采用 GPUI 技术实现</li>
@@ -94,36 +96,20 @@
 <li><a href="https://github.com/messense/jieba-rs" target="_blank" rel="noopener noreferrer" class="rp-link">jieba-rs</a> 中文分词</li>
 <li><a href="https://github.com/fancy-regex/fancy-regex" target="_blank" rel="noopener noreferrer" class="rp-link">fancy-regex</a> 一款支持环视、反向引用等高级特性的 Rust 正则表达式库，提供兼容 Oniguruma 语法的模式</li>
 </ul>
-<h2 class="rp-toc-include" id="文件与文档"><a href="#文件与文档" class="rp-header-anchor rp-link" aria-hidden="true">#</a>文件与文档</h2>
 <h2 class="rp-toc-include" id="约束求解"><a href="#约束求解" class="rp-header-anchor rp-link" aria-hidden="true">#</a>约束求解</h2>
 <ul>
-<li>
-<p><a href="https://github.com/prove-rs/z3.rs" target="_blank" rel="noopener noreferrer" class="rp-link">z3.rs</a> Z3 求解器的 Rust 绑定，可用于约束求解与形式化验证</p>
-</li>
-<li>
-<p><a href="https://github.com/typst/typst" target="_blank" rel="noopener noreferrer" class="rp-link">Typst</a> 基于 Rust 的标记式文档排版系统，内置脚本、数学公式与参考文献管理，支持增量编译，提供本地编译器和 CLI 将文档生成为 PDF</p>
-</li>
-<li>
-<p><a href="https://github.com/xberg-io/xberg" target="_blank" rel="noopener noreferrer" class="rp-link">xberg</a> 基于 Rust 的多格式文档解析引擎，由 Kreuzberg 演进而来，支持文本、表格、图像与元数据提取、OCR 和结构化输出，提供多语言绑定、CLI、REST API 与 MCP 服务</p>
-</li>
-<li>
-<p><a href="https://github.com/dmtrKovalenko/fff.nvim" target="_blank" rel="noopener noreferrer" class="rp-link">fff.nvim</a> 面向 AI 智能体、Neovim、Rust、C 及 NodeJS 的<strong>速度最快、精度最高</strong>的文件检索工具包</p>
-</li>
-<li>
-<p><a href="https://github.com/tafia/calamine" target="_blank" rel="noopener noreferrer" class="rp-link">calamine</a> 电子表格读取库</p>
-</li>
-<li>
-<p><a href="https://github.com/firecrawl/anydoc" target="_blank" rel="noopener noreferrer" class="rp-link">anydoc</a> 将 Word、PowerPoint、Excel、OpenDocument、RTF、EPUB、CSV 和 PDF 转换为干净的 Markdown，基于 Rust 构建，提供 Node.js 和 Python 绑定</p>
-</li>
-<li>
-<p><a href="https://github.com/firecrawl/pdf-inspector" target="_blank" rel="noopener noreferrer" class="rp-link">pdf-inspector</a> 快速 Rust PDF 分类与文本抽取库，可识别扫描件/文本型 PDF、生成 Markdown，并提供 Python、Node.js 与 WASM 绑定</p>
-</li>
-<li>
-<p><a href="https://github.com/run-llama/liteparse" target="_blank" rel="noopener noreferrer" class="rp-link">liteparse</a> Rust 文档解析库与命令行工具，提供 Node.js、Python 和 WASM 绑定</p>
-</li>
-<li>
-<p><a href="https://github.com/erweixin/RaTeX" target="_blank" rel="noopener noreferrer" class="rp-link">RaTeX</a> LaTeX 数学公式渲染器</p>
-</li>
+<li><a href="https://github.com/prove-rs/z3.rs" target="_blank" rel="noopener noreferrer" class="rp-link">z3.rs</a> Z3 求解器的 Rust 绑定，可用于约束求解与形式化验证</li>
+</ul>
+<h2 class="rp-toc-include" id="文件与文档"><a href="#文件与文档" class="rp-header-anchor rp-link" aria-hidden="true">#</a>文件与文档</h2>
+<ul>
+<li><a href="https://github.com/typst/typst" target="_blank" rel="noopener noreferrer" class="rp-link">Typst</a> 基于 Rust 的标记式文档排版系统，内置脚本、数学公式与参考文献管理，支持增量编译，提供本地编译器和 CLI 将文档生成为 PDF</li>
+<li><a href="https://github.com/xberg-io/xberg" target="_blank" rel="noopener noreferrer" class="rp-link">xberg</a> 基于 Rust 的多格式文档解析引擎，由 Kreuzberg 演进而来，支持文本、表格、图像与元数据提取、OCR 和结构化输出，提供多语言绑定、CLI、REST API 与 MCP 服务</li>
+<li><a href="https://github.com/dmtrKovalenko/fff.nvim" target="_blank" rel="noopener noreferrer" class="rp-link">fff.nvim</a> 面向 AI 智能体、Neovim、Rust、C 及 NodeJS 的<strong>速度最快、精度最高</strong>的文件检索工具包</li>
+<li><a href="https://github.com/tafia/calamine" target="_blank" rel="noopener noreferrer" class="rp-link">calamine</a> 电子表格读取库</li>
+<li><a href="https://github.com/firecrawl/anydoc" target="_blank" rel="noopener noreferrer" class="rp-link">anydoc</a> 将 Word、PowerPoint、Excel、OpenDocument、RTF、EPUB、CSV 和 PDF 转换为干净的 Markdown，基于 Rust 构建，提供 Node.js 和 Python 绑定</li>
+<li><a href="https://github.com/firecrawl/pdf-inspector" target="_blank" rel="noopener noreferrer" class="rp-link">pdf-inspector</a> 快速 Rust PDF 分类与文本抽取库，可识别扫描件/文本型 PDF、生成 Markdown，并提供 Python、Node.js 与 WASM 绑定</li>
+<li><a href="https://github.com/run-llama/liteparse" target="_blank" rel="noopener noreferrer" class="rp-link">liteparse</a> Rust 文档解析库与命令行工具，提供 Node.js、Python 和 WASM 绑定</li>
+<li><a href="https://github.com/erweixin/RaTeX" target="_blank" rel="noopener noreferrer" class="rp-link">RaTeX</a> LaTeX 数学公式渲染器</li>
 </ul>
 <h2 class="rp-toc-include" id="系统与嵌入式"><a href="#系统与嵌入式" class="rp-header-anchor rp-link" aria-hidden="true">#</a>系统与嵌入式</h2>
 <ul>
@@ -143,6 +129,9 @@
 <li><a href="https://github.com/sa-tokens/sa-token-rust" target="_blank" rel="noopener noreferrer" class="rp-link">sa-token-rust</a> 开源、免费、轻量级 Rust 权限认证框架</li>
 </ul>
 <h2 class="rp-toc-include" id="构建与测试"><a href="#构建与测试" class="rp-header-anchor rp-link" aria-hidden="true">#</a>构建与测试</h2>
+<ul>
+<li><a href="https://github.com/mitsuhiko/insta" target="_blank" rel="noopener noreferrer" class="rp-link">insta</a> Rust 快照测试库</li>
+</ul>
 <p>通用的版本管理、Git 与发布工具见<a href="/awesome/engineering" class="rp-link">工程化</a>。</p>
 <ul>
 <li><a href="https://github.com/indexable-inc/blaze" target="_blank" rel="noopener noreferrer" class="rp-link">blaze</a> 自带 Rust 工具链的早期增量构建工具，提供类似 Cargo 的构建、运行与测试命令，支持按函数增量编译与可选的运行中热更新，主要支持 Apple Silicon macOS 与 Linux</li>
@@ -150,7 +139,7 @@
 <li><a href="https://github.com/cross-rs/cross" target="_blank" rel="noopener noreferrer" class="rp-link">cross</a> <strong>无需配置</strong>即可实现 Rust 库的<strong>交叉编译</strong>与<strong>交叉测试</strong>。</li>
 <li><a href="https://github.com/rust-fuzz/afl.rs" target="_blank" rel="noopener noreferrer" class="rp-link">afl.rs</a> 使用 American Fuzzy Lop 对 Rust 代码进行模糊测试</li>
 <li><a href="https://github.com/unrs/unrs-resolver" target="_blank" rel="noopener noreferrer" class="rp-link">unrs-resolver</a> 支持 PNP 的 webpack 增强解析库 Rust 移植版</li>
-</ul><!--/$--></div><footer class="rp-doc-footer"><div class="rp-doc-footer__edit"><a href="https://github.com/wangxingkang/xingkang.wang/tree/main/docs/awesome/rust.mdx" target="_blank" rel="noopener noreferrer" class="rp-edit-link rp-link">编辑此页面</a></div><div class="rp-doc-footer__divider"></div><div class="rp-prev-next-page"><a href="/awesome/go" class="rp-prev-next-page__item rp-prev-next-page__prev rp-link"><span class="rp-prev-next-page__item__desc">上一页</span><span class="rp-prev-next-page__item__title"><svg width="1em" height="1em" viewBox="0 0 32 32" class="rp-prev-next-page__icon rp-prev-next-page__rotate_180"><path fill="currentColor" d="M22 16 12 26l-1.4-1.4 8.6-8.6-8.6-8.6L12 6z"></path></svg><span>Go</span></span></a><a href="/awesome/swift" class="rp-prev-next-page__item rp-prev-next-page__next rp-link"><span class="rp-prev-next-page__item__desc">下一页</span><span class="rp-prev-next-page__item__title"><span>Swift</span><svg width="1em" height="1em" viewBox="0 0 32 32" class="rp-prev-next-page__icon"><path fill="currentColor" d="M22 16 12 26l-1.4-1.4 8.6-8.6-8.6-8.6L12 6z"></path></svg></span></a></div></footer></main></div><aside class="rp-doc-layout__outline rp-scrollbar"><div class="rp-outline"><div class="rp-outline__title">目录<svg width="14" height="14" class="rp-progress-circle"><circle cx="7" cy="7" r="6" stroke-linecap="round" fill="none" stroke="var(--rp-c-divider-light)" stroke-width="2"></circle><circle cx="7" cy="7" r="6" stroke-linecap="round" fill="none" stroke="var(--rp-c-brand)" stroke-width="2" stroke-dasharray="37.69911184307752" stroke-dashoffset="37.69911184307752" transform="rotate(-90 7 7)" style="transition:stroke-dashoffset 0.3s"></circle></svg></div><nav class="rp-outline__toc rp-scrollbar"><a href="#官方资源" class="rp-toc-item rp-link" title="官方资源" style="padding-left:0" data-depth="0"><span class="rp-toc-item__text rp-doc">官方资源</span></a><a href="#学习" class="rp-toc-item rp-link" title="学习" style="padding-left:0" data-depth="0"><span class="rp-toc-item__text rp-doc">学习</span></a><a href="#ai-开发" class="rp-toc-item rp-link" title="AI 开发" style="padding-left:0" data-depth="0"><span class="rp-toc-item__text rp-doc">AI 开发</span></a><a href="#web-与网络" class="rp-toc-item rp-link" title="Web 与网络" style="padding-left:0" data-depth="0"><span class="rp-toc-item__text rp-doc">Web 与网络</span></a><a href="#后台任务与调度" class="rp-toc-item rp-link" title="后台任务与调度" style="padding-left:0" data-depth="0"><span class="rp-toc-item__text rp-doc">后台任务与调度</span></a><a href="#gui-与终端界面" class="rp-toc-item rp-link" title="GUI 与终端界面" style="padding-left:0" data-depth="0"><span class="rp-toc-item__text rp-doc">GUI 与终端界面</span></a><a href="#图形与游戏" class="rp-toc-item rp-link" title="图形与游戏" style="padding-left:0" data-depth="0"><span class="rp-toc-item__text rp-doc">图形与游戏</span></a><a href="#数据库与数据访问" class="rp-toc-item rp-link" title="数据库与数据访问" style="padding-left:0" data-depth="0"><span class="rp-toc-item__text rp-doc">数据库与数据访问</span></a><a href="#数据结构与文本处理" class="rp-toc-item rp-link" title="数据结构与文本处理" style="padding-left:0" data-depth="0"><span class="rp-toc-item__text rp-doc">数据结构与文本处理</span></a><a href="#文件与文档" class="rp-toc-item rp-link" title="文件与文档" style="padding-left:0" data-depth="0"><span class="rp-toc-item__text rp-doc">文件与文档</span></a><a href="#约束求解" class="rp-toc-item rp-link" title="约束求解" style="padding-left:0" data-depth="0"><span class="rp-toc-item__text rp-doc">约束求解</span></a><a href="#系统与嵌入式" class="rp-toc-item rp-link" title="系统与嵌入式" style="padding-left:0" data-depth="0"><span class="rp-toc-item__text rp-doc">系统与嵌入式</span></a><a href="#语言运行时与互操作" class="rp-toc-item rp-link" title="语言运行时与互操作" style="padding-left:0" data-depth="0"><span class="rp-toc-item__text rp-doc">语言运行时与互操作</span></a><a href="#身份认证与权限" class="rp-toc-item rp-link" title="身份认证与权限" style="padding-left:0" data-depth="0"><span class="rp-toc-item__text rp-doc">身份认证与权限</span></a><a href="#构建与测试" class="rp-toc-item rp-link" title="构建与测试" style="padding-left:0" data-depth="0"><span class="rp-toc-item__text rp-doc">构建与测试</span></a></nav><div class="rp-outline__divider"></div><div class="rp-outline__bottom"><a href="https://github.com/wangxingkang/xingkang.wang/tree/main/docs/awesome/rust.mdx" target="_blank" rel="noopener noreferrer" class="rp-outline__action-row rp-edit-link rp-link"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><path d="M17 3a2.828 2.828 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5z"></path></svg><span>编辑此页面</span></a></div></div></aside></div></div>
+</ul><!--/$--></div><footer class="rp-doc-footer"><div class="rp-doc-footer__edit"><a href="https://github.com/wangxingkang/xingkang.wang/tree/main/docs/awesome/rust.mdx" target="_blank" rel="noopener noreferrer" class="rp-edit-link rp-link">编辑此页面</a></div><div class="rp-doc-footer__divider"></div><div class="rp-prev-next-page"><a href="/awesome/go" class="rp-prev-next-page__item rp-prev-next-page__prev rp-link"><span class="rp-prev-next-page__item__desc">上一页</span><span class="rp-prev-next-page__item__title"><svg width="1em" height="1em" viewBox="0 0 32 32" class="rp-prev-next-page__icon rp-prev-next-page__rotate_180"><path fill="currentColor" d="M22 16 12 26l-1.4-1.4 8.6-8.6-8.6-8.6L12 6z"></path></svg><span>Go</span></span></a><a href="/awesome/swift" class="rp-prev-next-page__item rp-prev-next-page__next rp-link"><span class="rp-prev-next-page__item__desc">下一页</span><span class="rp-prev-next-page__item__title"><span>Swift</span><svg width="1em" height="1em" viewBox="0 0 32 32" class="rp-prev-next-page__icon"><path fill="currentColor" d="M22 16 12 26l-1.4-1.4 8.6-8.6-8.6-8.6L12 6z"></path></svg></span></a></div></footer></main></div><aside class="rp-doc-layout__outline rp-scrollbar"><div class="rp-outline"><div class="rp-outline__title">目录<svg width="14" height="14" class="rp-progress-circle"><circle cx="7" cy="7" r="6" stroke-linecap="round" fill="none" stroke="var(--rp-c-divider-light)" stroke-width="2"></circle><circle cx="7" cy="7" r="6" stroke-linecap="round" fill="none" stroke="var(--rp-c-brand)" stroke-width="2" stroke-dasharray="37.69911184307752" stroke-dashoffset="37.69911184307752" transform="rotate(-90 7 7)" style="transition:stroke-dashoffset 0.3s"></circle></svg></div><nav class="rp-outline__toc rp-scrollbar"><a href="#官方资源" class="rp-toc-item rp-link" title="官方资源" style="padding-left:0" data-depth="0"><span class="rp-toc-item__text rp-doc">官方资源</span></a><a href="#学习" class="rp-toc-item rp-link" title="学习" style="padding-left:0" data-depth="0"><span class="rp-toc-item__text rp-doc">学习</span></a><a href="#ai-开发" class="rp-toc-item rp-link" title="AI 开发" style="padding-left:0" data-depth="0"><span class="rp-toc-item__text rp-doc">AI 开发</span></a><a href="#web-与网络" class="rp-toc-item rp-link" title="Web 与网络" style="padding-left:0" data-depth="0"><span class="rp-toc-item__text rp-doc">Web 与网络</span></a><a href="#后台任务与调度" class="rp-toc-item rp-link" title="后台任务与调度" style="padding-left:0" data-depth="0"><span class="rp-toc-item__text rp-doc">后台任务与调度</span></a><a href="#gui-与终端界面" class="rp-toc-item rp-link" title="GUI 与终端界面" style="padding-left:0" data-depth="0"><span class="rp-toc-item__text rp-doc">GUI 与终端界面</span></a><a href="#图形与游戏" class="rp-toc-item rp-link" title="图形与游戏" style="padding-left:0" data-depth="0"><span class="rp-toc-item__text rp-doc">图形与游戏</span></a><a href="#数据库与数据访问" class="rp-toc-item rp-link" title="数据库与数据访问" style="padding-left:0" data-depth="0"><span class="rp-toc-item__text rp-doc">数据库与数据访问</span></a><a href="#数据结构与文本处理" class="rp-toc-item rp-link" title="数据结构与文本处理" style="padding-left:0" data-depth="0"><span class="rp-toc-item__text rp-doc">数据结构与文本处理</span></a><a href="#约束求解" class="rp-toc-item rp-link" title="约束求解" style="padding-left:0" data-depth="0"><span class="rp-toc-item__text rp-doc">约束求解</span></a><a href="#文件与文档" class="rp-toc-item rp-link" title="文件与文档" style="padding-left:0" data-depth="0"><span class="rp-toc-item__text rp-doc">文件与文档</span></a><a href="#系统与嵌入式" class="rp-toc-item rp-link" title="系统与嵌入式" style="padding-left:0" data-depth="0"><span class="rp-toc-item__text rp-doc">系统与嵌入式</span></a><a href="#语言运行时与互操作" class="rp-toc-item rp-link" title="语言运行时与互操作" style="padding-left:0" data-depth="0"><span class="rp-toc-item__text rp-doc">语言运行时与互操作</span></a><a href="#身份认证与权限" class="rp-toc-item rp-link" title="身份认证与权限" style="padding-left:0" data-depth="0"><span class="rp-toc-item__text rp-doc">身份认证与权限</span></a><a href="#构建与测试" class="rp-toc-item rp-link" title="构建与测试" style="padding-left:0" data-depth="0"><span class="rp-toc-item__text rp-doc">构建与测试</span></a></nav><div class="rp-outline__divider"></div><div class="rp-outline__bottom"><a href="https://github.com/wangxingkang/xingkang.wang/tree/main/docs/awesome/rust.mdx" target="_blank" rel="noopener noreferrer" class="rp-outline__action-row rp-edit-link rp-link"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><path d="M17 3a2.828 2.828 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5z"></path></svg><span>编辑此页面</span></a></div></div></aside></div></div>
     <div id="__rspress_modal_container"></div>
   </body>
 </html>

@@ -438,6 +438,7 @@ url: /awesome/ai.md
 
 ### 可观测性与评测
 
+- [Harbor](https://github.com/harbor-framework/harbor) 智能体与语言模型评测框架，支持构建基准测试、并行运行隔离环境及生成强化学习轨迹
 - [promptfoo](https://github.com/promptfoo/promptfoo) 面向大语言模型应用的评测与红队测试工具，支持提示词、智能体和 RAG 测试、多模型效果对比、漏洞扫描与可视化结果，提供 CLI、代码库及 CI/CD 集成
 - [Harness²](https://github.com/google-research/harness2) Google Research 开源的智能体运行框架递归优化研究工具，在固定模型权重下迭代提示词、工具、记忆与技能，积累跨任务改进经验，支持 Codex、OpenCode 执行器与多类基准评测
 - [@latitude-data/telemetry](https://www.npmjs.com/package/@latitude-data/telemetry) AI 智能体可观测性 SDK，记录多轮会话、工具调用与执行链路，支持失败分析、修复分发和真实轨迹回归验证
@@ -494,6 +495,7 @@ url: /awesome/ai.md
 
 ### 计算机与移动设备
 
+- [Freefall](https://github.com/walidboulanouar/freefall) 面向 macOS 的语音与屏幕智能体，可接入云端或本地模型并根据语音和屏幕内容执行操作
 - [agent-desktop](https://github.com/vercel-labs/agent-desktop) 面向 AI 智能体的桌面自动化 CLI 与 C 库，通过操作系统无障碍树读取和操作应用，支持 JSON 快照、元素引用及 macOS、Windows 与 Linux
 - [esp32-iphone-agent](https://github.com/onehumanbeing/esp32-iphone-agent) 通过 AirPlay 获取屏幕、ESP32-S3 USB HID 模拟鼠标与键盘的 iPhone 自动化智能体，接入 OpenAI 兼容视觉模型，支持点击、滑动、输入与绘制，无需越狱或开发者账号
 - [phone-harness](https://github.com/ShawnPana/phone-harness) 让 AI Agent 通过 macOS iPhone Mirroring 控制真实 iPhone 的轻量 Harness 与 Skill
@@ -545,6 +547,7 @@ url: /awesome/ai.md
 
 ### 三维与媒体
 
+- [Sculta](https://github.com/wrong-nebula/sculta) 面向 AI 智能体的纯 Rust 3D 建模引擎，提供命令行、WebAssembly 与 MCP 接口，支持多面体建模和无 GPU 预览渲染
 - [video-use](https://github.com/browser-use/video-use) 用编程智能体编辑视频
 - [blender-mcp](https://github.com/ahujasid/blender-mcp) Blender 模型上下文协议集成工具
 - [claude-video](https://github.com/bradautomates/claude-video) 赋予 Claude 观看任意视频的能力
@@ -1156,6 +1159,7 @@ url: /awesome/vibe-coding.md
 
 ### 原型与设计
 
+- [Open Artifacts](https://github.com/openartifactsai/open-artifacts) 面向编程智能体的本地创作与编辑工具，支持幻灯片、UI 设计、白板、表格等产物的编辑、批注与导出
 - [open-design](https://github.com/nexu-io/open-design) 本地优先、开源的 Claude Design 替代品
 - [superdesign](https://superdesign.dev) 页面设计
 - [M3E Canvas](https://github.com/lnkiai/m3e-canvas) 在浏览器中拖拽设计 Material 3 Expressive 交互原型，并导出供 AI 编码工具使用的提示词
@@ -1496,6 +1500,8 @@ url: /awesome/javascript.md
 
 ### 数据生成
 
+- [facesjs](https://github.com/zengm-games/facesjs) 生成矢量风格卡通人脸的 JavaScript 库
+
 - [chance](https://github.com/chancejs/chancejs) 适用于 JavaScript 的随机数据生成辅助库
 
 ### 序列化与数据格式
@@ -1604,6 +1610,7 @@ url: /awesome/javascript.md
 - [redux-remember](https://github.com/zewish/redux-remember) 将 Redux 状态保存到任意键值存储并重新水合，支持选择性持久化和多平台存储驱动
 - [reselect](https://github.com/reduxjs/reselect) Redux 选择器库
 - [yjs](https://github.com/yjs/yjs) 用于构建协作软件的共享数据类型
+  - [Y-CRDT](https://github.com/y-crdt/y-crdt) Yjs 的 Rust 移植版，支持共享数据的协同编辑与同步
   - [y-protocols](https://github.com/yjs/y-protocols)
   - [y-websocket](https://github.com/yjs/y-websocket)
   - [y-prosemirror](https://github.com/yjs/y-prosemirror)
@@ -1698,6 +1705,7 @@ url: /awesome/javascript.md
 
 ### 存储
 
+- [fakeIndexedDB](https://github.com/dumbmatter/fakeIndexedDB) 纯 JavaScript 的内存版 IndexedDB 实现，适用于测试中模拟浏览器数据库 API
 - [idb-keyval](https://github.com/jakearchibald/idb-keyval) 一款基于 IndexedDB 实现、极简小巧、基于 Promise 的键值存储库
 - [dexie](https://github.com/dexie/Dexie.js) 轻量级的 IndexedDB 库
 - [encrypt-storage](https://github.com/michelonsouza/encrypt-storage) EncryptStorage 为前端开发场景提供了更高一层的安全保障
@@ -1777,6 +1785,7 @@ url: /awesome/javascript.md
 
 ### 浏览器运行时与 WebAssembly
 
+- [Xmas.JS](https://github.com/0xfe-project/Xmas.JS) 轻量 JavaScript 与 TypeScript 运行时，内置 HTTP 服务、包管理和 WebAssembly 支持
 - [unkernel](https://github.com/pithings/unkernel) 将 Linux 内核编译为 WebAssembly，在浏览器中提供带持久化磁盘和网络的 Linux 环境，通过 JIT 运行未经修改的 RISC-V 64 位用户态程序
 - [js-dos](https://github.com/caiiiycuk/js-dos) 基于 DOSBox 与 DOSBox-X 的模拟器前端，可在浏览器或 Node.js 中运行 DOS 和 Windows 9x 程序，提供 WebAssembly 与纯 JavaScript 版本，支持存档、IPX 联机、WebGL 加速的 3Dfx 渲染及大型磁盘镜像流式加载
 - [emnapi](https://github.com/toyobayashi/emnapi) 适配 Emscripten、wasi-sdk、clang wasm32 与 napi-rs 的 Node-API 实现方案
@@ -2488,7 +2497,6 @@ url: /awesome/react.md
 
 - [BoardUI](https://github.com/BoardUI/boardui) 面向智能体界面与仪表盘的 React 设计体系，基于 React Aria 与 Tailwind CSS 4，提供聊天、思考状态、智能体日志及表单组件，通过 CLI 复制源码并支持 MCP，仓库包含免费层内容
 - [elevenlabs-ui](https://github.com/elevenlabs/ui) 基于 shadcn/ui 构建的组件库与自定义注册中心，可助力你更高效地开发多模态智能体
-- [tool-ui](https://github.com/assistant-ui/tool-ui) 用于 AI 界面的 UI 组件
 - [assistant-ui](https://github.com/assistant-ui/assistant-ui) 基于 TypeScript/React 的 AI 聊天专用库
 - [agentic-ui](https://github.com/antdigital-ai/agentic-ui) 面向智能体的 UI 组件库，提供多步推理可视化、工具调用展示、任务执行协同等 Agentic UI 能力
 - [@ant-design/x](https://x.ant.design/index-cn) AI 界面解决方案
@@ -2831,11 +2839,8 @@ url: /awesome/react.md
 ### 日历与时间轴
 
 - [react-github-calendar](https://github.com/grubersjoe/react-github-calendar) 用于展示 GitHub 贡献日历热力图的 React 组件
-
 - [dnd-timeline](https://github.com/samuelarbibe/dnd-timeline) 基于 dnd-kit 时间轴组件库
-
 - [react-big-calendar](https://github.com/jquense/react-big-calendar) 类似谷歌日历/Outlook的日历组件
-
 - [react-calendar-timeline](https://github.com/namespace-ee/react-calendar-timeline) 一款现代化、响应式的 React 时间轴组件
 
 ### 树形结构
@@ -3292,6 +3297,7 @@ url: /awesome/vue.md
 
 ## 开发工具
 
+- [Vize](https://github.com/ubugeeei-prod/vize) Rust 编写的 Vue 工具链，以共享解析器支持单文件组件编译、代码检查、类型检查、格式化与编辑器工具，提供 Vite 插件和 Nuxt 集成，目前处于实验性真实项目测试阶段
 - [@unhead/vue](https://github.com/unjs/unhead/tree/main/packages/vue) 适用于任意框架的全栈 `<head>` 工具包
 - [vue-macros](https://github.com/vue-macros/vue-macros) 探索并扩展更多适用于 Vue 的宏与语法糖
 
@@ -4065,6 +4071,7 @@ url: /awesome/python.md
 
 ## 网络与 Web
 
+- [f-ck\_data\_brokers](https://github.com/gary23w/f-ck_data_brokers) 自动向数据经纪商提交个人数据退出与删除请求的开源 Python 脚本
 - [scrapy](https://github.com/scrapy/scrapy) 一个快速、高级的 Python 网络爬取与抓取框架
 - [MediaCrawler](https://github.com/NanmiCoder/MediaCrawler) 自媒体平台爬虫
 - [tornado](https://github.com/tornadoweb/tornado) 网页框架与异步网络库
@@ -4216,6 +4223,7 @@ url: /awesome/rust.md
 
 ## AI 开发
 
+- [openrouter-rs](https://github.com/realmorrisliu/openrouter-rs) 提供类型安全接口的 OpenRouter Rust SDK
 - [rig](https://github.com/0xPlaygrounds/rig) 用 Rust 构建模块化、可扩展 LLM 应用的开发库，支持智能体工作流、多模型提供商和向量存储集成
 - [rust-genai](https://github.com/jeremychone/rust-genai) Rust 多提供商生成式 AI 客户端库，统一接入 OpenAI、Anthropic、Gemini、Ollama、DeepSeek、xAI 等模型服务
 - [async-openai](https://github.com/64bit/async-openai) 非官方 Rust 异步 OpenAI SDK，支持流式响应、WASM、Azure OpenAI 和 OpenAI 兼容服务
@@ -4243,6 +4251,7 @@ url: /awesome/rust.md
 
 ## GUI 与终端界面
 
+- [Smithay](https://github.com/Smithay/smithay) 用于构建 Wayland 合成器的模块化 Rust 库，提供常用协议、协议扩展与合成器功能组件，并附带 Anvil 示例合成器
 - [Rune (Anomaly)](https://github.com/anomalyco/rune) 原生 GPU 渲染的 Rust UI 框架，支持 macOS、Windows、Linux 与 Web，内置文本、布局和弹簧动画，可无头渲染 PNG、导出元素树并执行脚本化输入，当前为预发布版本
 - [gpui-fast](https://github.com/longbridge/gpui-fast) 从 Zed GPUI 拆分的实验性性能优化分支，通过增量渲染复用未变化的视图、布局与文本测量，支持滚动缓存及 macOS、Linux、Windows 原生窗口内容合成
 - [gpui-kit](https://github.com/longbridge/gpui-kit) Rust GUI 组件，用于构建出色的跨平台桌面应用程序，采用 GPUI 技术实现
@@ -4274,26 +4283,19 @@ url: /awesome/rust.md
 - [jieba-rs](https://github.com/messense/jieba-rs) 中文分词
 - [fancy-regex](https://github.com/fancy-regex/fancy-regex) 一款支持环视、反向引用等高级特性的 Rust 正则表达式库，提供兼容 Oniguruma 语法的模式
 
-## 文件与文档
-
 ## 约束求解
 
 - [z3.rs](https://github.com/prove-rs/z3.rs) Z3 求解器的 Rust 绑定，可用于约束求解与形式化验证
 
+## 文件与文档
+
 - [Typst](https://github.com/typst/typst) 基于 Rust 的标记式文档排版系统，内置脚本、数学公式与参考文献管理，支持增量编译，提供本地编译器和 CLI 将文档生成为 PDF
-
 - [xberg](https://github.com/xberg-io/xberg) 基于 Rust 的多格式文档解析引擎，由 Kreuzberg 演进而来，支持文本、表格、图像与元数据提取、OCR 和结构化输出，提供多语言绑定、CLI、REST API 与 MCP 服务
-
 - [fff.nvim](https://github.com/dmtrKovalenko/fff.nvim) 面向 AI 智能体、Neovim、Rust、C 及 NodeJS 的**速度最快、精度最高**的文件检索工具包
-
 - [calamine](https://github.com/tafia/calamine) 电子表格读取库
-
 - [anydoc](https://github.com/firecrawl/anydoc) 将 Word、PowerPoint、Excel、OpenDocument、RTF、EPUB、CSV 和 PDF 转换为干净的 Markdown，基于 Rust 构建，提供 Node.js 和 Python 绑定
-
 - [pdf-inspector](https://github.com/firecrawl/pdf-inspector) 快速 Rust PDF 分类与文本抽取库，可识别扫描件/文本型 PDF、生成 Markdown，并提供 Python、Node.js 与 WASM 绑定
-
 - [liteparse](https://github.com/run-llama/liteparse) Rust 文档解析库与命令行工具，提供 Node.js、Python 和 WASM 绑定
-
 - [RaTeX](https://github.com/erweixin/RaTeX) LaTeX 数学公式渲染器
 
 ## 系统与嵌入式
@@ -4314,6 +4316,8 @@ url: /awesome/rust.md
 - [sa-token-rust](https://github.com/sa-tokens/sa-token-rust) 开源、免费、轻量级 Rust 权限认证框架
 
 ## 构建与测试
+
+- [insta](https://github.com/mitsuhiko/insta) Rust 快照测试库
 
 通用的版本管理、Git 与发布工具见[工程化](/awesome/engineering.md)。
 
@@ -4363,6 +4367,7 @@ url: /awesome/cpp.md
 
 ## 库
 
+- [RE2](https://github.com/google/re2) 快速、安全且支持线程并发的 C++ 正则表达式库，避免回溯型引擎的性能陷阱
 - [cpp-httplib](https://github.com/yhirose/cpp-httplib) 一个仅含头文件的 C++ HTTP/HTTPS 服务端与客户端库
 - [abseil-cpp](https://github.com/abseil/abseil-cpp) Abseil 通用库（C++）
 - [fmt](https://github.com/fmtlib/fmt) 快速且类型安全的现代 C++ 格式化库
@@ -4455,6 +4460,8 @@ url: /awesome/react-native.md
 
 ### 交互与手势
 
+- [react-native-gallery-preview](https://github.com/chrizuuu/react-native-gallery-preview) 支持手势交互与动画的 React Native 图片画廊预览组件
+- [react-native-drax](https://github.com/nuclearpasta/react-native-drax) React Native 拖放交互库
 - [drag-select](https://github.com/osamaqarem/drag-select) 一款 React Native 实用工具，用于实现列表项的滑动自动选中手势功能，就像你常用的相册类应用那样
 - [react-native-pulsar](https://github.com/software-mansion/pulsar/tree/main/react-native/react-native-pulsar) 一款适用于 React Native 的触感反馈开发工具包
 - [react-native-zoom-toolkit](https://github.com/Glazzes/react-native-zoom-toolkit) 双指缩放工具库
@@ -4484,6 +4491,7 @@ url: /awesome/react-native.md
 
 ### 数据展示
 
+- [react-native-looped-carousel](https://github.com/phil-r/react-native-looped-carousel) React Native 循环轮播组件
 - [react-native-blurhash](https://github.com/mrousavy/react-native-blurhash) 一个用于在内容加载时显示彩色模糊占位图的库
 - [react-native-calendars](https://github.com/wix/react-native-calendars) React Native 日历组件
 - [variable-header-blur](https://github.com/hewad-mubariz/variable-header-blur) 适用于 Expo 应用的跨平台原生头部模糊效果
@@ -4776,6 +4784,7 @@ url: /awesome/desktop.md
 
 ### 跨平台框架
 
+- [nsh](https://github.com/longbridge/nsh) Rust 构建的跨平台原生 UI 框架，支持使用 Rust、TSX 或两者混合开发，在 iOS、Android、macOS、Windows 与 Linux 上使用原生视图，支持 Web、GPUI 和终端渲染，可独立打包或嵌入现有应用
 - [Exact](https://github.com/expo/exact) Expo 的跨平台应用运行时，以声明式 Contract 描述界面、以 TypeScript 或 Rust 编写数据逻辑，支持 Web、macOS、iOS 与 Linux，并提供跨平台自动化交互和测试工具，API 尚未稳定
 - [zero-native](https://github.com/vercel-labs/zero-native) 使用 Zig 与网页 UI 开发桌面及移动端应用
 - [wails](https://github.com/wailsapp/wails) 使用 Go 构建精美应用程序
@@ -4791,8 +4800,8 @@ url: /awesome/desktop.md
 
 ### 截屏与录制
 
-- [Tendedero](https://github.com/alejandrobujan/tendedero) 原生 macOS 截图与录屏管理工具，将截图、录屏及复制的图片悬挂在屏幕顶部，支持快速复制、标注、预览与拖拽分享
 - [wl-screenrec](https://github.com/rosalyntg/wl-screenrec) 面向 wlroots 系 Wayland 合成器的高性能录屏工具，支持硬件编码
+- [Tendedero](https://github.com/alejandrobujan/tendedero) 原生 macOS 截图与录屏管理工具，将截图、录屏及复制的图片悬挂在屏幕顶部，支持快速复制、标注、预览与拖拽分享
 - [macshot](https://github.com/sw33tLie/macshot) 功能齐全的原生 macOS 截屏录屏工具：支持标注批注、自动脱敏隐私信息、GIF 录制、OCR 图文识别 + 翻译、长滚屏截取、图片美化等诸多功能
 - [HushSnap](https://github.com/tcita/HushSnap) Windows 本地截屏与离线 OCR 工具，支持标注、脱敏和置顶
 - [Kiri](https://github.com/yuxino/Kiri) 跨平台本地截图、录屏与 OCR 工具，支持标注、二维码识别、GIF/MP4 导出和素材管理
@@ -4805,6 +4814,7 @@ url: /awesome/desktop.md
 
 ### 系统管理
 
+- [Argus](https://github.com/Ray-lea/Argus) 基于 Rust 与 GPUI Kit 构建的现代 Windows 任务管理器，直接调用 Windows 原生接口展示系统资源与进程信息
 - [Aerial](https://github.com/pengchujin/aerial-tv) 面向 Android 电视、盒子与投影仪的开源 tvOS 风格启动器，提供无广告应用桌面、应用与信号源管理、手机扫码整理及航拍屏保，支持免 Root 安装与恢复原桌面
 - [cleanyourtv](https://github.com/Gathin23/cleanyourtv) 面向 Android TV 与 Google TV 的精简与桌面定制方案，借助 AI 编程助手通过 Wi-Fi ADB 备份配置、禁用预装广告与遥测服务，并安装 Apple TV 风格启动器，提供恢复脚本，无需 Root
 - [Bulk Crap Uninstaller](https://github.com/BCUninstaller/Bulk-Crap-Uninstaller) Windows 批量卸载工具，支持清理残留、识别孤立应用，并兼容 Microsoft Store、Steam 与多种卸载器
@@ -4858,6 +4868,7 @@ url: /awesome/desktop.md
 
 ### 开发辅助
 
+- [rscode](https://github.com/rokartur/rscode) 使用 Rust 重建的 Visual Studio Code 桌面代码编辑器
 - [PlotJuggler](https://github.com/PlotJuggler/PlotJuggler) 开源多模态时间序列可视化工具，可交互分析录制或实时数据
 - [GitUp](https://github.com/git-up/GitUp) Git 操作终端
 - [gitify](https://github.com/gitify-app/gitify) 菜单栏显示 Git 通知
@@ -4865,6 +4876,7 @@ url: /awesome/desktop.md
 
 ### 媒体播放
 
+- [Nyxt](https://github.com/atlas-engineer/nyxt) 面向键盘与可编程工作流的开源浏览器，支持自定义与自动化
 - [HGhub](https://github.com/Minireel/HGhub) 基于 Rust 与 Tauri 2 的黄果短剧第三方客户端，支持 Windows、macOS 和 Android，提供竖屏播放、搜索与本地收藏，采用 PolyForm Noncommercial 非商业许可
 - [iina](https://github.com/iina/iina) 适用于 macOS 的现代视频播放器
 - [mpv](https://github.com/mpv-player/mpv) 命令行媒体播放器
@@ -4874,8 +4886,8 @@ url: /awesome/desktop.md
 
 ### 远程控制
 
-- [voxl](https://github.com/tembo/voxl) Rust 编写的浏览器远程桌面工具，通过 WebSocket 传输 H.264 并用 WebCodecs 解码，支持 Linux X11、macOS 和 Windows 桌面串流，以及远程输入、剪贴板、音频和文件传输
 - [CrossDesk](https://github.com/kunkundi/crossdesk) 支持通过浏览器访问的轻量级跨平台远程桌面软件
+- [voxl](https://github.com/tembo/voxl) Rust 编写的浏览器远程桌面工具，通过 WebSocket 传输 H.264 并用 WebCodecs 解码，支持 Linux X11、macOS 和 Windows 桌面串流，以及远程输入、剪贴板、音频和文件传输
 - [rustdesk](https://github.com/rustdesk/rustdesk) 一款可自建托管的开源远程桌面应用
 - [scrcpy](https://github.com/Genymobile/scrcpy) 显示并控制你的安卓设备
 - [deskreen](https://github.com/pavlobu/deskreen) 将任意带有网页浏览器的设备变成电脑的副屏
@@ -4889,6 +4901,7 @@ url: /awesome/desktop.md
 
 ### 三维建模
 
+- [FreeCAD](https://github.com/FreeCAD/FreeCAD) 开源参数化 3D CAD 建模工具，支持约束草图、模型历史与参数编辑及工程图生成，适用于产品设计、机械工程和建筑，提供 Python API，支持 Windows、macOS 和 Linux
 - [SolidCraft](https://github.com/tangency-labs/solidcraft) Rust 构建的开源参数化 3D CAD 应用，支持桌面与浏览器运行，提供约束草图、可编辑特征时间线、STEP/STL 等格式导出及内置 MCP 自动化建模
 - [OpenSCAD](https://github.com/openscad/openscad) 面向程序员的开源脚本式实体 3D CAD 建模软件
 
@@ -4902,6 +4915,7 @@ url: /awesome/desktop.md
 
 ### 媒体处理
 
+- [ZigZag](https://github.com/simpsoka/zigzag) Rust 编写的跨平台可视化刺绣设计编辑器，支持将 SVG 转为针迹、导出 PES/DST/EXP/JEF/VP3 格式及通过蓝牙发送到 Brother Skitch，提供 CLI 与 MCP，支持 macOS、Windows 和 Linux
 - [Natron](https://github.com/NatronGitHub/Natron) 开源节点式视频合成与视觉特效工具，支持 Linux、macOS 和 Windows，提供 32 位浮点线性色彩处理、OpenColorIO 色彩管理、OpenFX 插件及无界面渲染
 - [PhotoCraft](https://github.com/storytold/photocraft) 纯 Rust 的开源 Photoshop 重实现，支持图层、蒙版、调整层、PSD/PSB 读写和 GPU 合成，并提供 CLI 与 MCP
 - [LightCraft](https://github.com/storytold/lightcraft) 纯 Rust 的开源 Lightroom 重实现，提供照片图库、RAW 无损编辑、调色、局部蒙版，并支持 CLI 与 MCP
@@ -4925,6 +4939,7 @@ url: /awesome/desktop.md
 
 ### 文档与阅读
 
+- [Rnote](https://github.com/flxzt/rnote) 用于素描与手写笔记的应用，支持数字化墨迹和画布工作流
 - [PdfCraft](https://github.com/storytold/pdfcraft) 纯 Rust 的开源 Adobe Acrobat 重实现，支持阅读、整理、合并、拆分、表单与加密 PDF，并提供 CLI 与 MCP
 - [WordCraft](https://github.com/storytold/wordcraft) 纯 Rust 的开源 Microsoft Word 重实现，支持 DOCX 读写、样式排版、表格、修订与 PDF 导出，提供跨平台桌面、WebAssembly、CLI 与 MCP
 - [Easydict](https://github.com/tisfeng/Easydict) 简洁易用的 macOS 词典翻译应用，支持划词翻译、截图 OCR 与多翻译服务结果对照，集成苹果系统词典、OpenAI、Gemini、DeepL 等服务
@@ -5109,6 +5124,7 @@ url: /awesome/engineering.md
 
 ### 代码质量
 
+- [Vale](https://github.com/vale-cli/vale) 面向 Markdown 等标记文本的快速、可扩展风格检查器
 - [oxlint](https://github.com/oxc-project/oxc/tree/HEAD/npm/oxlint)
 - [oxfmt](https://github.com/oxc-project/oxc/tree/HEAD/npm/oxfmt)
 - [@sxzz/eslint-config](https://github.com/sxzz/eslint-config) 支持 JavaScript、TypeScript、Vue、Astro 与 Prettier 的 ESLint 配置预设
@@ -5702,6 +5718,7 @@ url: /awesome/ops.md
 
 ### 代理与隧道
 
+- [sing-box](https://github.com/SagerNet/sing-box) 通用代理平台，支持多种代理协议与网络转发场景
 - [Orbien](https://github.com/orbien-org/orbien) 基于 Rust 与 Tokio 的轻量内网穿透工具，支持 TCP、UDP、HTTP、HTTPS 与 SOCKS5 隧道，提供跨平台桌面客户端和服务端 Web 管理界面
 - [v2rayNG](https://github.com/2dust/v2rayNG) Android V2Ray 客户端，支持 Xray 与 v2fly 内核及 VLESS、VMess、Trojan、Shadowsocks 等协议
 - [rathole](https://github.com/rathole-org/rathole) 一款基于 Rust 编写、用于内网穿透的轻量级高性能反向代理工具，可作为 frp 和 ngrok 的替代方案
@@ -5785,6 +5802,7 @@ url: /awesome/ops.md
 
 ### 会话与 Shell 增强
 
+- [Nushell](https://github.com/nushell/nushell) 跨平台现代 Shell，以结构化数据管道处理命令输出
 - [pure](https://github.com/sindresorhus/pure) 简洁、快速的 Zsh 命令行提示符
 - [ohmyzsh](https://github.com/ohmyzsh/ohmyzsh)
 - [zsh](https://github.com/zsh-users/zsh)
@@ -5800,6 +5818,7 @@ url: /awesome/ops.md
 
 ### 文件与数据处理
 
+- [fselect](https://github.com/jhspetersson/fselect) 使用类 SQL 查询搜索文件的命令行工具，支持 CSV、JSON 输出及索引搜索
 - [dua-cli](https://github.com/Byron/dua-cli) 基于 Rust 的跨平台磁盘占用分析与清理 CLI，默认并行扫描，提供交互式目录浏览与标记删除，支持缓存和构建产物清理、树形占用报告及 SVG 火焰图
 - [Zstandard](https://github.com/facebook/zstd) 面向实时场景的快速无损压缩算法，提供 C 语言参考库与 zstd 命令行工具，支持可调压缩级别及字典压缩，兼顾压缩率与解压速度
 - [bzip3](https://github.com/iczelia/bzip3) BZip2 的后继压缩工具，针对文本与代码提供高压缩率，支持并行压缩与解压
@@ -5887,6 +5906,7 @@ url: /awesome/security.md
 
 ### 技能与工具
 
+- [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) 面向 Claude Code 等智能体的漏洞挖掘与授权红队测试技能包，覆盖 Web 漏洞、企业身份与基础设施测试、证据整理及报告生成，支持 Burp MCP 集成
 - [@arcjet/guard](https://www.npmjs.com/package/@arcjet/guard) AI 智能体运行时安全 SDK，提供提示注入检测、工具调用授权、敏感信息处理与速率限制
 - [SkillSpector](https://github.com/NVIDIA/SkillSpector) NVIDIA 开源的 AI Agent Skills 安全扫描器，用于在安装前检测漏洞、恶意模式、提示注入、数据外泄和供应链风险
 - [reverse-skill](https://github.com/zhaoxuya520/reverse-skill) 逆向/渗透/安全技能路由包 - AI 自动路由 + 按需自举工具链 + 自动进化经验库
@@ -5894,6 +5914,7 @@ url: /awesome/security.md
 
 ### 代码审计
 
+- [ARTEX](https://github.com/BaaRai/ARTEX) 可自托管的 LLM 多智能体渗透测试平台，通过规划器与执行器协作调用工具，以资产图和探索图追踪测试过程，关联 HTTP 请求响应证据，并提供测试范围、人工审批与预算控制
 - [shannon](https://github.com/KeygraphHQ/shannon) 全自动自主型 AI 黑客，可在你的 Web 应用中挖掘真实漏洞利用代码。Shannon 在无提示、可访问源码的 XBOW 基准测试中，实现了 96.15% 的成功率。
 - [defending-code-reference-harness](https://github.com/anthropics/defending-code-reference-harness) 具备威胁建模、漏洞扫描、问题分级处置、漏洞补丁修复相关实操能力，配套一套可自定义的自动化扫描测试框架
 - [deepsec](https://github.com/vercel-labs/deepsec) 由代码智能体驱动、用于在代码库中挖掘漏洞的安全检测工具
@@ -6168,6 +6189,7 @@ url: /awesome/website.md
 
 ### 游戏
 
+- [Basketball GM](https://github.com/zengm-games/zengm) 完全在浏览器端运行的单人篮球及其他体育经营模拟游戏
 - [MarbleBlast](https://github.com/Vanilagy/MarbleBlast) 《弹珠冲击黄金版》与《弹珠冲击白金版》的网页移植版本
 - [Claude of Tanks](https://github.com/Kevin-Liu-01/Claude-of-Tanks) 基于 Three.js 与 Vite 构建的网页坦克战斗模拟器，提供装甲、弹道、物理与可破坏战场
 

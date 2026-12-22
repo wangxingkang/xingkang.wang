@@ -5,12 +5,12 @@
 <title>JavaScript - 阿康酱</title>
 <script>{;const saved = localStorage.getItem('rspress-theme-appearance');const preferDark = window.matchMedia('(prefers-color-scheme: dark)').matches;const defaultTheme = 'auto';const theme = saved === 'light' || saved === 'dark' || saved === 'auto' ? saved : defaultTheme;const isDark = theme === 'auto' ? preferDark : theme === 'dark';document.documentElement.classList.toggle('dark', isDark);document.documentElement.classList.toggle('rp-dark', isDark);document.documentElement.style.colorScheme = isDark ? 'dark' : 'light';}</script>
 <link href="/static/css/styles.7ed07af40d.css" rel="stylesheet">
-<link rel="preload" href="/static/js/async/route-a8b74ca3933c.64b4e9e415.js" as="script">
+<link rel="preload" href="/static/js/async/route-a8b74ca3933c.c27068a2c5.js" as="script">
 <script defer src="/static/js/styles.b30b1ffd71.js"></script>
 <script defer src="/static/js/lib-react.3ad4ebfce5.js"></script>
 <script defer src="/static/js/lib-router.699e4dd5bf.js"></script>
 <script defer src="/static/js/4963.df04d5a19c.js"></script>
-<script defer src="/static/js/index.6b3ed1e32b.js"></script>
+<script defer src="/static/js/index.c871e48323.js"></script>
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="generator" content="Rspress v2.0.18">
 <link rel="icon" href="/rspress-icon.png">
@@ -232,7 +232,12 @@
 </ul>
 <h3 class="rp-toc-include" id="数据生成"><a href="#数据生成" class="rp-header-anchor rp-link" aria-hidden="true">#</a>数据生成</h3>
 <ul>
-<li><a href="https://github.com/chancejs/chancejs" target="_blank" rel="noopener noreferrer" class="rp-link">chance</a> 适用于 JavaScript 的随机数据生成辅助库</li>
+<li>
+<p><a href="https://github.com/zengm-games/facesjs" target="_blank" rel="noopener noreferrer" class="rp-link">facesjs</a> 生成矢量风格卡通人脸的 JavaScript 库</p>
+</li>
+<li>
+<p><a href="https://github.com/chancejs/chancejs" target="_blank" rel="noopener noreferrer" class="rp-link">chance</a> 适用于 JavaScript 的随机数据生成辅助库</p>
+</li>
 </ul>
 <h3 class="rp-toc-include" id="序列化与数据格式"><a href="#序列化与数据格式" class="rp-header-anchor rp-link" aria-hidden="true">#</a>序列化与数据格式</h3>
 <ul>
@@ -349,6 +354,7 @@
 <li><a href="https://github.com/reduxjs/reselect" target="_blank" rel="noopener noreferrer" class="rp-link">reselect</a> Redux 选择器库</li>
 <li><a href="https://github.com/yjs/yjs" target="_blank" rel="noopener noreferrer" class="rp-link">yjs</a> 用于构建协作软件的共享数据类型<!-- -->
 <ul>
+<li><a href="https://github.com/y-crdt/y-crdt" target="_blank" rel="noopener noreferrer" class="rp-link">Y-CRDT</a> Yjs 的 Rust 移植版，支持共享数据的协同编辑与同步</li>
 <li><a href="https://github.com/yjs/y-protocols" target="_blank" rel="noopener noreferrer" class="rp-link">y-protocols</a></li>
 <li><a href="https://github.com/yjs/y-websocket" target="_blank" rel="noopener noreferrer" class="rp-link">y-websocket</a></li>
 <li><a href="https://github.com/yjs/y-prosemirror" target="_blank" rel="noopener noreferrer" class="rp-link">y-prosemirror</a></li>
@@ -447,6 +453,7 @@
 </ul>
 <h3 class="rp-toc-include" id="存储"><a href="#存储" class="rp-header-anchor rp-link" aria-hidden="true">#</a>存储</h3>
 <ul>
+<li><a href="https://github.com/dumbmatter/fakeIndexedDB" target="_blank" rel="noopener noreferrer" class="rp-link">fakeIndexedDB</a> 纯 JavaScript 的内存版 IndexedDB 实现，适用于测试中模拟浏览器数据库 API</li>
 <li><a href="https://github.com/jakearchibald/idb-keyval" target="_blank" rel="noopener noreferrer" class="rp-link">idb-keyval</a> 一款基于 IndexedDB 实现、极简小巧、基于 Promise 的键值存储库</li>
 <li><a href="https://github.com/dexie/Dexie.js" target="_blank" rel="noopener noreferrer" class="rp-link">dexie</a> 轻量级的 IndexedDB 库</li>
 <li><a href="https://github.com/michelonsouza/encrypt-storage" target="_blank" rel="noopener noreferrer" class="rp-link">encrypt-storage</a> EncryptStorage 为前端开发场景提供了更高一层的安全保障</li>
@@ -529,6 +536,7 @@
 </ul>
 <h3 class="rp-toc-include" id="浏览器运行时与-webassembly"><a href="#浏览器运行时与-webassembly" class="rp-header-anchor rp-link" aria-hidden="true">#</a>浏览器运行时与 WebAssembly</h3>
 <ul>
+<li><a href="https://github.com/0xfe-project/Xmas.JS" target="_blank" rel="noopener noreferrer" class="rp-link">Xmas.JS</a> 轻量 JavaScript 与 TypeScript 运行时，内置 HTTP 服务、包管理和 WebAssembly 支持</li>
 <li><a href="https://github.com/pithings/unkernel" target="_blank" rel="noopener noreferrer" class="rp-link">unkernel</a> 将 Linux 内核编译为 WebAssembly，在浏览器中提供带持久化磁盘和网络的 Linux 环境，通过 JIT 运行未经修改的 RISC-V 64 位用户态程序</li>
 <li><a href="https://github.com/caiiiycuk/js-dos" target="_blank" rel="noopener noreferrer" class="rp-link">js-dos</a> 基于 DOSBox 与 DOSBox-X 的模拟器前端，可在浏览器或 Node.js 中运行 DOS 和 Windows 9x 程序，提供 WebAssembly 与纯 JavaScript 版本，支持存档、IPX 联机、WebGL 加速的 3Dfx 渲染及大型磁盘镜像流式加载</li>
 <li><a href="https://github.com/toyobayashi/emnapi" target="_blank" rel="noopener noreferrer" class="rp-link">emnapi</a> 适配 Emscripten、wasi-sdk、clang wasm32 与 napi-rs 的 Node-API 实现方案</li>

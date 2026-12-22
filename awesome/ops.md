@@ -178,6 +178,7 @@
 
 ### 代理与隧道
 
+- [sing-box](https://github.com/SagerNet/sing-box) 通用代理平台，支持多种代理协议与网络转发场景
 - [Orbien](https://github.com/orbien-org/orbien) 基于 Rust 与 Tokio 的轻量内网穿透工具，支持 TCP、UDP、HTTP、HTTPS 与 SOCKS5 隧道，提供跨平台桌面客户端和服务端 Web 管理界面
 - [v2rayNG](https://github.com/2dust/v2rayNG) Android V2Ray 客户端，支持 Xray 与 v2fly 内核及 VLESS、VMess、Trojan、Shadowsocks 等协议
 - [rathole](https://github.com/rathole-org/rathole) 一款基于 Rust 编写、用于内网穿透的轻量级高性能反向代理工具，可作为 frp 和 ngrok 的替代方案
@@ -261,6 +262,7 @@
 
 ### 会话与 Shell 增强
 
+- [Nushell](https://github.com/nushell/nushell) 跨平台现代 Shell，以结构化数据管道处理命令输出
 - [pure](https://github.com/sindresorhus/pure) 简洁、快速的 Zsh 命令行提示符
 - [ohmyzsh](https://github.com/ohmyzsh/ohmyzsh)
 - [zsh](https://github.com/zsh-users/zsh)
@@ -276,6 +278,7 @@
 
 ### 文件与数据处理
 
+- [fselect](https://github.com/jhspetersson/fselect) 使用类 SQL 查询搜索文件的命令行工具，支持 CSV、JSON 输出及索引搜索
 - [dua-cli](https://github.com/Byron/dua-cli) 基于 Rust 的跨平台磁盘占用分析与清理 CLI，默认并行扫描，提供交互式目录浏览与标记删除，支持缓存和构建产物清理、树形占用报告及 SVG 火焰图
 - [Zstandard](https://github.com/facebook/zstd) 面向实时场景的快速无损压缩算法，提供 C 语言参考库与 zstd 命令行工具，支持可调压缩级别及字典压缩，兼顾压缩率与解压速度
 - [bzip3](https://github.com/iczelia/bzip3) BZip2 的后继压缩工具，针对文本与代码提供高压缩率，支持并行压缩与解压

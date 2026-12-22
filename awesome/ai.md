@@ -128,6 +128,7 @@
 
 ### 可观测性与评测
 
+- [Harbor](https://github.com/harbor-framework/harbor) 智能体与语言模型评测框架，支持构建基准测试、并行运行隔离环境及生成强化学习轨迹
 - [promptfoo](https://github.com/promptfoo/promptfoo) 面向大语言模型应用的评测与红队测试工具，支持提示词、智能体和 RAG 测试、多模型效果对比、漏洞扫描与可视化结果，提供 CLI、代码库及 CI/CD 集成
 - [Harness²](https://github.com/google-research/harness2) Google Research 开源的智能体运行框架递归优化研究工具，在固定模型权重下迭代提示词、工具、记忆与技能，积累跨任务改进经验，支持 Codex、OpenCode 执行器与多类基准评测
 - [@latitude-data/telemetry](https://www.npmjs.com/package/@latitude-data/telemetry) AI 智能体可观测性 SDK，记录多轮会话、工具调用与执行链路，支持失败分析、修复分发和真实轨迹回归验证
@@ -184,6 +185,7 @@
 
 ### 计算机与移动设备
 
+- [Freefall](https://github.com/walidboulanouar/freefall) 面向 macOS 的语音与屏幕智能体，可接入云端或本地模型并根据语音和屏幕内容执行操作
 - [agent-desktop](https://github.com/vercel-labs/agent-desktop) 面向 AI 智能体的桌面自动化 CLI 与 C 库，通过操作系统无障碍树读取和操作应用，支持 JSON 快照、元素引用及 macOS、Windows 与 Linux
 - [esp32-iphone-agent](https://github.com/onehumanbeing/esp32-iphone-agent) 通过 AirPlay 获取屏幕、ESP32-S3 USB HID 模拟鼠标与键盘的 iPhone 自动化智能体，接入 OpenAI 兼容视觉模型，支持点击、滑动、输入与绘制，无需越狱或开发者账号
 - [phone-harness](https://github.com/ShawnPana/phone-harness) 让 AI Agent 通过 macOS iPhone Mirroring 控制真实 iPhone 的轻量 Harness 与 Skill
@@ -235,6 +237,7 @@
 
 ### 三维与媒体
 
+- [Sculta](https://github.com/wrong-nebula/sculta) 面向 AI 智能体的纯 Rust 3D 建模引擎，提供命令行、WebAssembly 与 MCP 接口，支持多面体建模和无 GPU 预览渲染
 - [video-use](https://github.com/browser-use/video-use) 用编程智能体编辑视频
 - [blender-mcp](https://github.com/ahujasid/blender-mcp) Blender 模型上下文协议集成工具
 - [claude-video](https://github.com/bradautomates/claude-video) 赋予 Claude 观看任意视频的能力

@@ -126,6 +126,7 @@
 
 ### 跨平台框架
 
+- [nsh](https://github.com/longbridge/nsh) Rust 构建的跨平台原生 UI 框架，支持使用 Rust、TSX 或两者混合开发，在 iOS、Android、macOS、Windows 与 Linux 上使用原生视图，支持 Web、GPUI 和终端渲染，可独立打包或嵌入现有应用
 - [Exact](https://github.com/expo/exact) Expo 的跨平台应用运行时，以声明式 Contract 描述界面、以 TypeScript 或 Rust 编写数据逻辑，支持 Web、macOS、iOS 与 Linux，并提供跨平台自动化交互和测试工具，API 尚未稳定
 - [zero-native](https://github.com/vercel-labs/zero-native) 使用 Zig 与网页 UI 开发桌面及移动端应用
 - [wails](https://github.com/wailsapp/wails) 使用 Go 构建精美应用程序
@@ -141,8 +142,8 @@
 
 ### 截屏与录制
 
-- [Tendedero](https://github.com/alejandrobujan/tendedero) 原生 macOS 截图与录屏管理工具，将截图、录屏及复制的图片悬挂在屏幕顶部，支持快速复制、标注、预览与拖拽分享
 - [wl-screenrec](https://github.com/rosalyntg/wl-screenrec) 面向 wlroots 系 Wayland 合成器的高性能录屏工具，支持硬件编码
+- [Tendedero](https://github.com/alejandrobujan/tendedero) 原生 macOS 截图与录屏管理工具，将截图、录屏及复制的图片悬挂在屏幕顶部，支持快速复制、标注、预览与拖拽分享
 - [macshot](https://github.com/sw33tLie/macshot) 功能齐全的原生 macOS 截屏录屏工具：支持标注批注、自动脱敏隐私信息、GIF 录制、OCR 图文识别 + 翻译、长滚屏截取、图片美化等诸多功能
 - [HushSnap](https://github.com/tcita/HushSnap) Windows 本地截屏与离线 OCR 工具，支持标注、脱敏和置顶
 - [Kiri](https://github.com/yuxino/Kiri) 跨平台本地截图、录屏与 OCR 工具，支持标注、二维码识别、GIF/MP4 导出和素材管理
@@ -155,6 +156,7 @@
 
 ### 系统管理
 
+- [Argus](https://github.com/Ray-lea/Argus) 基于 Rust 与 GPUI Kit 构建的现代 Windows 任务管理器，直接调用 Windows 原生接口展示系统资源与进程信息
 - [Aerial](https://github.com/pengchujin/aerial-tv) 面向 Android 电视、盒子与投影仪的开源 tvOS 风格启动器，提供无广告应用桌面、应用与信号源管理、手机扫码整理及航拍屏保，支持免 Root 安装与恢复原桌面
 - [cleanyourtv](https://github.com/Gathin23/cleanyourtv) 面向 Android TV 与 Google TV 的精简与桌面定制方案，借助 AI 编程助手通过 Wi-Fi ADB 备份配置、禁用预装广告与遥测服务，并安装 Apple TV 风格启动器，提供恢复脚本，无需 Root
 - [Bulk Crap Uninstaller](https://github.com/BCUninstaller/Bulk-Crap-Uninstaller) Windows 批量卸载工具，支持清理残留、识别孤立应用，并兼容 Microsoft Store、Steam 与多种卸载器
@@ -208,6 +210,7 @@
 
 ### 开发辅助
 
+- [rscode](https://github.com/rokartur/rscode) 使用 Rust 重建的 Visual Studio Code 桌面代码编辑器
 - [PlotJuggler](https://github.com/PlotJuggler/PlotJuggler) 开源多模态时间序列可视化工具，可交互分析录制或实时数据
 - [GitUp](https://github.com/git-up/GitUp) Git 操作终端
 - [gitify](https://github.com/gitify-app/gitify) 菜单栏显示 Git 通知
@@ -215,6 +218,7 @@
 
 ### 媒体播放
 
+- [Nyxt](https://github.com/atlas-engineer/nyxt) 面向键盘与可编程工作流的开源浏览器，支持自定义与自动化
 - [HGhub](https://github.com/Minireel/HGhub) 基于 Rust 与 Tauri 2 的黄果短剧第三方客户端，支持 Windows、macOS 和 Android，提供竖屏播放、搜索与本地收藏，采用 PolyForm Noncommercial 非商业许可
 - [iina](https://github.com/iina/iina) 适用于 macOS 的现代视频播放器
 - [mpv](https://github.com/mpv-player/mpv) 命令行媒体播放器
@@ -224,8 +228,8 @@
 
 ### 远程控制
 
-- [voxl](https://github.com/tembo/voxl) Rust 编写的浏览器远程桌面工具，通过 WebSocket 传输 H.264 并用 WebCodecs 解码，支持 Linux X11、macOS 和 Windows 桌面串流，以及远程输入、剪贴板、音频和文件传输
 - [CrossDesk](https://github.com/kunkundi/crossdesk) 支持通过浏览器访问的轻量级跨平台远程桌面软件
+- [voxl](https://github.com/tembo/voxl) Rust 编写的浏览器远程桌面工具，通过 WebSocket 传输 H.264 并用 WebCodecs 解码，支持 Linux X11、macOS 和 Windows 桌面串流，以及远程输入、剪贴板、音频和文件传输
 - [rustdesk](https://github.com/rustdesk/rustdesk) 一款可自建托管的开源远程桌面应用
 - [scrcpy](https://github.com/Genymobile/scrcpy) 显示并控制你的安卓设备
 - [deskreen](https://github.com/pavlobu/deskreen) 将任意带有网页浏览器的设备变成电脑的副屏
@@ -239,6 +243,7 @@
 
 ### 三维建模
 
+- [FreeCAD](https://github.com/FreeCAD/FreeCAD) 开源参数化 3D CAD 建模工具，支持约束草图、模型历史与参数编辑及工程图生成，适用于产品设计、机械工程和建筑，提供 Python API，支持 Windows、macOS 和 Linux
 - [SolidCraft](https://github.com/tangency-labs/solidcraft) Rust 构建的开源参数化 3D CAD 应用，支持桌面与浏览器运行，提供约束草图、可编辑特征时间线、STEP/STL 等格式导出及内置 MCP 自动化建模
 - [OpenSCAD](https://github.com/openscad/openscad) 面向程序员的开源脚本式实体 3D CAD 建模软件
 
@@ -252,6 +257,7 @@
 
 ### 媒体处理
 
+- [ZigZag](https://github.com/simpsoka/zigzag) Rust 编写的跨平台可视化刺绣设计编辑器，支持将 SVG 转为针迹、导出 PES/DST/EXP/JEF/VP3 格式及通过蓝牙发送到 Brother Skitch，提供 CLI 与 MCP，支持 macOS、Windows 和 Linux
 - [Natron](https://github.com/NatronGitHub/Natron) 开源节点式视频合成与视觉特效工具，支持 Linux、macOS 和 Windows，提供 32 位浮点线性色彩处理、OpenColorIO 色彩管理、OpenFX 插件及无界面渲染
 - [PhotoCraft](https://github.com/storytold/photocraft) 纯 Rust 的开源 Photoshop 重实现，支持图层、蒙版、调整层、PSD/PSB 读写和 GPU 合成，并提供 CLI 与 MCP
 - [LightCraft](https://github.com/storytold/lightcraft) 纯 Rust 的开源 Lightroom 重实现，提供照片图库、RAW 无损编辑、调色、局部蒙版，并支持 CLI 与 MCP
@@ -275,6 +281,7 @@
 
 ### 文档与阅读
 
+- [Rnote](https://github.com/flxzt/rnote) 用于素描与手写笔记的应用，支持数字化墨迹和画布工作流
 - [PdfCraft](https://github.com/storytold/pdfcraft) 纯 Rust 的开源 Adobe Acrobat 重实现，支持阅读、整理、合并、拆分、表单与加密 PDF，并提供 CLI 与 MCP
 - [WordCraft](https://github.com/storytold/wordcraft) 纯 Rust 的开源 Microsoft Word 重实现，支持 DOCX 读写、样式排版、表格、修订与 PDF 导出，提供跨平台桌面、WebAssembly、CLI 与 MCP
 - [Easydict](https://github.com/tisfeng/Easydict) 简洁易用的 macOS 词典翻译应用，支持划词翻译、截图 OCR 与多翻译服务结果对照，集成苹果系统词典、OpenAI、Gemini、DeepL 等服务

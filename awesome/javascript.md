@@ -217,6 +217,8 @@
 
 ### 数据生成
 
+- [facesjs](https://github.com/zengm-games/facesjs) 生成矢量风格卡通人脸的 JavaScript 库
+
 - [chance](https://github.com/chancejs/chancejs) 适用于 JavaScript 的随机数据生成辅助库
 
 ### 序列化与数据格式
@@ -325,6 +327,7 @@
 - [redux-remember](https://github.com/zewish/redux-remember) 将 Redux 状态保存到任意键值存储并重新水合，支持选择性持久化和多平台存储驱动
 - [reselect](https://github.com/reduxjs/reselect) Redux 选择器库
 - [yjs](https://github.com/yjs/yjs) 用于构建协作软件的共享数据类型
+  - [Y-CRDT](https://github.com/y-crdt/y-crdt) Yjs 的 Rust 移植版，支持共享数据的协同编辑与同步
   - [y-protocols](https://github.com/yjs/y-protocols)
   - [y-websocket](https://github.com/yjs/y-websocket)
   - [y-prosemirror](https://github.com/yjs/y-prosemirror)
@@ -419,6 +422,7 @@
 
 ### 存储
 
+- [fakeIndexedDB](https://github.com/dumbmatter/fakeIndexedDB) 纯 JavaScript 的内存版 IndexedDB 实现，适用于测试中模拟浏览器数据库 API
 - [idb-keyval](https://github.com/jakearchibald/idb-keyval) 一款基于 IndexedDB 实现、极简小巧、基于 Promise 的键值存储库
 - [dexie](https://github.com/dexie/Dexie.js) 轻量级的 IndexedDB 库
 - [encrypt-storage](https://github.com/michelonsouza/encrypt-storage) EncryptStorage 为前端开发场景提供了更高一层的安全保障
@@ -498,6 +502,7 @@
 
 ### 浏览器运行时与 WebAssembly
 
+- [Xmas.JS](https://github.com/0xfe-project/Xmas.JS) 轻量 JavaScript 与 TypeScript 运行时，内置 HTTP 服务、包管理和 WebAssembly 支持
 - [unkernel](https://github.com/pithings/unkernel) 将 Linux 内核编译为 WebAssembly，在浏览器中提供带持久化磁盘和网络的 Linux 环境，通过 JIT 运行未经修改的 RISC-V 64 位用户态程序
 - [js-dos](https://github.com/caiiiycuk/js-dos) 基于 DOSBox 与 DOSBox-X 的模拟器前端，可在浏览器或 Node.js 中运行 DOS 和 Windows 9x 程序，提供 WebAssembly 与纯 JavaScript 版本，支持存档、IPX 联机、WebGL 加速的 3Dfx 渲染及大型磁盘镜像流式加载
 - [emnapi](https://github.com/toyobayashi/emnapi) 适配 Emscripten、wasi-sdk、clang wasm32 与 napi-rs 的 Node-API 实现方案

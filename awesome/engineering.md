@@ -72,6 +72,7 @@
 
 ### 代码质量
 
+- [Vale](https://github.com/vale-cli/vale) 面向 Markdown 等标记文本的快速、可扩展风格检查器
 - [oxlint](https://github.com/oxc-project/oxc/tree/HEAD/npm/oxlint)
 - [oxfmt](https://github.com/oxc-project/oxc/tree/HEAD/npm/oxfmt)
 - [@sxzz/eslint-config](https://github.com/sxzz/eslint-config) 支持 JavaScript、TypeScript、Vue、Astro 与 Prettier 的 ESLint 配置预设

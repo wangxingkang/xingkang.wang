@@ -50,6 +50,7 @@
 
 ### 技能与工具
 
+- [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) 面向 Claude Code 等智能体的漏洞挖掘与授权红队测试技能包，覆盖 Web 漏洞、企业身份与基础设施测试、证据整理及报告生成，支持 Burp MCP 集成
 - [@arcjet/guard](https://www.npmjs.com/package/@arcjet/guard) AI 智能体运行时安全 SDK，提供提示注入检测、工具调用授权、敏感信息处理与速率限制
 - [SkillSpector](https://github.com/NVIDIA/SkillSpector) NVIDIA 开源的 AI Agent Skills 安全扫描器，用于在安装前检测漏洞、恶意模式、提示注入、数据外泄和供应链风险
 - [reverse-skill](https://github.com/zhaoxuya520/reverse-skill) 逆向/渗透/安全技能路由包 - AI 自动路由 + 按需自举工具链 + 自动进化经验库
@@ -57,6 +58,7 @@
 
 ### 代码审计
 
+- [ARTEX](https://github.com/BaaRai/ARTEX) 可自托管的 LLM 多智能体渗透测试平台，通过规划器与执行器协作调用工具，以资产图和探索图追踪测试过程，关联 HTTP 请求响应证据，并提供测试范围、人工审批与预算控制
 - [shannon](https://github.com/KeygraphHQ/shannon) 全自动自主型 AI 黑客，可在你的 Web 应用中挖掘真实漏洞利用代码。Shannon 在无提示、可访问源码的 XBOW 基准测试中，实现了 96.15% 的成功率。
 - [defending-code-reference-harness](https://github.com/anthropics/defending-code-reference-harness) 具备威胁建模、漏洞扫描、问题分级处置、漏洞补丁修复相关实操能力，配套一套可自定义的自动化扫描测试框架
 - [deepsec](https://github.com/vercel-labs/deepsec) 由代码智能体驱动、用于在代码库中挖掘漏洞的安全检测工具
