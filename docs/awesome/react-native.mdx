@@ -56,6 +56,8 @@
 
 ### 交互与手势
 
+- [react-native-gallery-preview](https://github.com/chrizuuu/react-native-gallery-preview) 支持手势交互与动画的 React Native 图片画廊预览组件
+- [react-native-drax](https://github.com/nuclearpasta/react-native-drax) React Native 拖放交互库
 - [drag-select](https://github.com/osamaqarem/drag-select) 一款 React Native 实用工具，用于实现列表项的滑动自动选中手势功能，就像你常用的相册类应用那样
 - [react-native-pulsar](https://github.com/software-mansion/pulsar/tree/main/react-native/react-native-pulsar) 一款适用于 React Native 的触感反馈开发工具包
 - [react-native-zoom-toolkit](https://github.com/Glazzes/react-native-zoom-toolkit) 双指缩放工具库
@@ -85,6 +87,7 @@
 
 ### 数据展示
 
+- [react-native-looped-carousel](https://github.com/phil-r/react-native-looped-carousel) React Native 循环轮播组件
 - [react-native-blurhash](https://github.com/mrousavy/react-native-blurhash) 一个用于在内容加载时显示彩色模糊占位图的库
 - [react-native-calendars](https://github.com/wix/react-native-calendars) React Native 日历组件
 - [variable-header-blur](https://github.com/hewad-mubariz/variable-header-blur) 适用于 Expo 应用的跨平台原生头部模糊效果

@@ -175,6 +175,7 @@
 
 ## 开发工具
 
+- [Vize](https://github.com/ubugeeei-prod/vize) Rust 编写的 Vue 工具链，以共享解析器支持单文件组件编译、代码检查、类型检查、格式化与编辑器工具，提供 Vite 插件和 Nuxt 集成，目前处于实验性真实项目测试阶段
 - [@unhead/vue](https://github.com/unjs/unhead/tree/main/packages/vue) 适用于任意框架的全栈 `<head>` 工具包
 - [vue-macros](https://github.com/vue-macros/vue-macros) 探索并扩展更多适用于 Vue 的宏与语法糖
 
