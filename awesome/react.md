@@ -427,8 +427,12 @@
 
 ### 日历与时间轴
 
+- [react-github-calendar](https://github.com/grubersjoe/react-github-calendar) 用于展示 GitHub 贡献日历热力图的 React 组件
+
 - [dnd-timeline](https://github.com/samuelarbibe/dnd-timeline) 基于 dnd-kit 时间轴组件库
+
 - [react-big-calendar](https://github.com/jquense/react-big-calendar) 类似谷歌日历/Outlook的日历组件
+
 - [react-calendar-timeline](https://github.com/namespace-ee/react-calendar-timeline) 一款现代化、响应式的 React 时间轴组件
 
 ### 树形结构
