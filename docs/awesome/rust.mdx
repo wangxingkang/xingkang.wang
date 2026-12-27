@@ -36,6 +36,7 @@
 
 ## Web 与网络
 
+- [utoipa](https://github.com/juhaku/utoipa) Rust 的 OpenAPI 文档生成库，支持通过代码注解在编译时生成接口文档
 - [rustls](https://github.com/rustls/rustls) 用 Rust 实现的 TLS 库，支持 TLS 1.2 和 TLS 1.3
 - [reqwest](https://github.com/seanmonstar/reqwest) 易用且功能完备的 Rust HTTP 客户端，提供异步与阻塞接口，支持 JSON、表单与文件上传、重定向策略、代理、TLS、Cookie 存储及 WebAssembly
 - [Loco](https://github.com/loco-rs/loco) 受 Ruby on Rails 启发的 Rust Web 应用框架，基于 Axum 并强调约定优于配置，集成 ORM、控制器、模板视图、后台任务、定时调度、邮件与存储

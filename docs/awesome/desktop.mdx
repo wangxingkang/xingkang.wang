@@ -178,6 +178,7 @@
 
 ### 沟通与社交
 
+- [Mattermost Mobile](https://github.com/mattermost/mattermost-mobile) 基于 React Native 的 Mattermost iOS 与 Android 客户端
 - [Caprine](https://github.com/sindresorhus/caprine) 注重隐私的跨平台 Facebook Messenger 桌面客户端
 
 ### 办公自动化
