@@ -495,6 +495,7 @@ url: /awesome/ai.md
 
 ### 计算机与移动设备
 
+- [OpenSky](https://github.com/saadkamal/opensky) 跨平台语音与文本桌面智能体，可接入云端模型或本地 Ollama 与 Whisper 控制电脑
 - [Freefall](https://github.com/walidboulanouar/freefall) 面向 macOS 的语音与屏幕智能体，可接入云端或本地模型并根据语音和屏幕内容执行操作
 - [agent-desktop](https://github.com/vercel-labs/agent-desktop) 面向 AI 智能体的桌面自动化 CLI 与 C 库，通过操作系统无障碍树读取和操作应用，支持 JSON 快照、元素引用及 macOS、Windows 与 Linux
 - [esp32-iphone-agent](https://github.com/onehumanbeing/esp32-iphone-agent) 通过 AirPlay 获取屏幕、ESP32-S3 USB HID 模拟鼠标与键盘的 iPhone 自动化智能体，接入 OpenAI 兼容视觉模型，支持点击、滑动、输入与绘制，无需越狱或开发者账号
@@ -673,6 +674,7 @@ url: /awesome/ai.md
 
 ### 图片生成与增强
 
+- [AI Pose Gallery](https://github.com/anhao/ai-pose-gallery-zh) 开源 AI 角色参考工作台与 ComfyUI 插件，提供角色设定、姿势、服装和肖像素材库
 - [ArtCraft](https://github.com/storytold/artcraft) 面向艺术家、设计师和电影人的开源 AI 创作工作台，支持 2D 画布、3D 场景搭建、图像和视频生成及多模型选择
 - [sprite-gen](https://github.com/aldegad/sprite-gen) 放进一张画，出来的是游戏可直接使用的精灵
 - [jaaz](https://github.com/11cafe/jaaz) 内容创作多模态智能体
@@ -795,6 +797,7 @@ url: /awesome/ai.md
 
 ### 资讯监控、交易与金融
 
+- [Horizon](https://github.com/Thysrael/Horizon) AI 新闻雷达，可聚合资讯并生成中英文每日简报
 - [ai-goofish-monitor](https://github.com/Usagi-org/ai-goofish-monitor) 基于 Playwright 和AI实现的闲鱼多任务实时/定时监控与智能分析系统，配备了功能完善的后台管理UI。帮助用户从闲鱼海量商品中，找到心仪产品
 - [valuecell](https://github.com/ValueCell-ai/valuecell) ValueCell 是一个由社区驱动、面向金融应用的多智能体平台
 - [TradingAgents-CN](https://github.com/hsliuping/TradingAgents-CN) 面向 A 股的中文多智能体研究助手，支持辩论式分析、自然语言选股、数据获取技能与纸面模拟交易，采用核心开源、应用层专有的混合授权
@@ -837,6 +840,7 @@ url: /awesome/ai.md
 
 ### 个人助手、客户端与多平台接入
 
+- [Alma](https://github.com/yetone/alma) 跨平台 AI 编程智能体运行器与 Herdr 图形客户端，支持桌面、iPhone 和 Android
 - [OpenMinis](https://github.com/OpenMinis/OpenMinis) 面向 iOS 与 Android 的开源移动智能体客户端，可接入 Claude、GPT、Gemini 等模型服务，内置设备端 Linux 沙箱、浏览器自动化、可扩展技能与持久记忆，并集成日历、提醒事项等系统工具
 - [hermes-agent](https://github.com/NousResearch/hermes-agent) 与你一同成长的智能体
   - [hermes-workspace](https://github.com/outsourc-e/hermes-workspace) Hermes Agent 专属原生网页工作区，集成聊天、终端、记忆库、技能集与调试检查工具
@@ -870,6 +874,7 @@ url: /awesome/ai.md
 
 ### 智能体扩展
 
+- [Agent WeChat](https://github.com/thisnick/agent-wechat) 开源微信客户端，提供桌面界面、CLI 和 API，支持 AI 智能体接入
 - [ds-bot](https://github.com/Fei2411/DeepSeek-Bot) DeepSeek Harness 的社区机器人插件，支持创建具备持久记忆的独立 Bot、群聊协作、模型切换与 Token 用量统计，数据保存在本地
 - [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) DeepSeek Harness 插件精选列表，收录可通过 dsh plugin add 安装的社区插件
 - [dsh-market](https://github.com/dsh-market/dsh-market) DeepSeek Harness 插件市场项目，用于集中发现和分发 DSH 生态插件
@@ -4071,6 +4076,9 @@ url: /awesome/python.md
 
 ## 网络与 Web
 
+- [Requests](https://github.com/psf/requests) 易用的 Python HTTP 客户端库，支持会话、认证和文件上传
+- [aiohttp](https://github.com/aio-libs/aiohttp) 基于 asyncio 的 Python 异步 HTTP 客户端与服务端框架
+- [HTTPX](https://github.com/encode/httpx) Python HTTP 客户端，支持同步与异步请求及 HTTP/2
 - [f-ck\_data\_brokers](https://github.com/gary23w/f-ck_data_brokers) 自动向数据经纪商提交个人数据退出与删除请求的开源 Python 脚本
 - [scrapy](https://github.com/scrapy/scrapy) 一个快速、高级的 Python 网络爬取与抓取框架
 - [MediaCrawler](https://github.com/NanmiCoder/MediaCrawler) 自媒体平台爬虫
@@ -4086,6 +4094,8 @@ url: /awesome/python.md
 
 - [json\_repair](https://github.com/mangiucugna/json_repair) 可修复来自大语言模型、接口、日志与用户输入的格式错误 JSON
 - [redis](https://github.com/redis/redis-py) Redis 官方 Python 客户端
+- [Psycopg](https://github.com/psycopg/psycopg) Python 的 PostgreSQL 数据库适配库
+- [asyncpg](https://github.com/MagicStack/asyncpg) 基于 asyncio 的高性能 PostgreSQL 客户端库
 - [honker](https://github.com/russellromney/honker) SQLite 扩展与绑定，兼容 Postgres 的 NOTIFY/LISTEN 机制，支持持久队列、数据流、发布订阅及任务调度器
 - [yfinance](https://github.com/ranaroussi/yfinance) 通过雅虎财经 API 下载市场行情数据
 - [czsc](https://github.com/waditu/czsc) 基于 Rust 与 Python 的缠论技术分析和量化研究工具，支持分型、笔与中枢识别、信号与交易策略组合、多周期分析、行情数据接入及 K 线可视化
@@ -4132,6 +4142,8 @@ url: /awesome/go.md
 
 ## 网络与服务端
 
+- [coder/websocket](https://github.com/coder/websocket) 简洁、符合 Go 习惯用法的 WebSocket 库
+- [Resty](https://github.com/go-resty/resty) Go HTTP、REST 和 SSE 客户端库
 - [Beego](https://github.com/beego/beego) 面向 RESTful API、Web 应用与后端服务的 Go 全栈框架，采用 MVC 架构，提供路由、ORM、会话、缓存、日志与任务模块，并配套 bee 开发工具
 - [chi](https://github.com/go-chi/chi) 轻量、可组合的 Go HTTP 路由库，兼容标准库 `net/http`，支持中间件、路由分组、子路由挂载及基于 `context` 的请求取消与超时控制，无外部依赖
 - [fasthttp](https://github.com/valyala/fasthttp) Go 语言的快速 HTTP 包
@@ -4231,6 +4243,7 @@ url: /awesome/rust.md
 
 ## Web 与网络
 
+- [utoipa](https://github.com/juhaku/utoipa) Rust 的 OpenAPI 文档生成库，支持通过代码注解在编译时生成接口文档
 - [rustls](https://github.com/rustls/rustls) 用 Rust 实现的 TLS 库，支持 TLS 1.2 和 TLS 1.3
 - [reqwest](https://github.com/seanmonstar/reqwest) 易用且功能完备的 Rust HTTP 客户端，提供异步与阻塞接口，支持 JSON、表单与文件上传、重定向策略、代理、TLS、Cookie 存储及 WebAssembly
 - [Loco](https://github.com/loco-rs/loco) 受 Ruby on Rails 启发的 Rust Web 应用框架，基于 Axum 并强调约定优于配置，集成 ORM、控制器、模板视图、后台任务、定时调度、邮件与存储
@@ -4836,6 +4849,7 @@ url: /awesome/desktop.md
 
 ### 沟通与社交
 
+- [Mattermost Mobile](https://github.com/mattermost/mattermost-mobile) 基于 React Native 的 Mattermost iOS 与 Android 客户端
 - [Caprine](https://github.com/sindresorhus/caprine) 注重隐私的跨平台 Facebook Messenger 桌面客户端
 
 ### 办公自动化
@@ -5139,6 +5153,7 @@ url: /awesome/engineering.md
 - [jscpd](https://github.com/kucherenko/jscpd) 源代码复制粘贴检测工具，支持 223 种文件格式
 - [markdownlint-cli2](https://github.com/DavidAnson/markdownlint-cli2) 基于配置、高效灵活的命令行工具，借助 markdownlint 库对 Markdown/CommonMark 文件进行代码检查
 - [cspell](https://github.com/streetsidesoftware/cspell) 企业级拼写检查工具，支持多语言词典与代码/文档场景下的错字自动检测
+  - [cspell-dicts](https://github.com/streetsidesoftware/cspell-dicts) CSpell 的社区词典集合，可扩展不同语言、框架与专业领域的拼写检查词汇
 
 ### 调试
 

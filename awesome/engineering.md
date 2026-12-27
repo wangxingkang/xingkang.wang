@@ -87,6 +87,7 @@
 - [jscpd](https://github.com/kucherenko/jscpd) 源代码复制粘贴检测工具，支持 223 种文件格式
 - [markdownlint-cli2](https://github.com/DavidAnson/markdownlint-cli2) 基于配置、高效灵活的命令行工具，借助 markdownlint 库对 Markdown/CommonMark 文件进行代码检查
 - [cspell](https://github.com/streetsidesoftware/cspell) 企业级拼写检查工具，支持多语言词典与代码/文档场景下的错字自动检测
+  - [cspell-dicts](https://github.com/streetsidesoftware/cspell-dicts) CSpell 的社区词典集合，可扩展不同语言、框架与专业领域的拼写检查词汇
 
 ### 调试
 

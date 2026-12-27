@@ -95,6 +95,9 @@
 
 ## 网络与 Web
 
+- [Requests](https://github.com/psf/requests) 易用的 Python HTTP 客户端库，支持会话、认证和文件上传
+- [aiohttp](https://github.com/aio-libs/aiohttp) 基于 asyncio 的 Python 异步 HTTP 客户端与服务端框架
+- [HTTPX](https://github.com/encode/httpx) Python HTTP 客户端，支持同步与异步请求及 HTTP/2
 - [f-ck\_data\_brokers](https://github.com/gary23w/f-ck_data_brokers) 自动向数据经纪商提交个人数据退出与删除请求的开源 Python 脚本
 - [scrapy](https://github.com/scrapy/scrapy) 一个快速、高级的 Python 网络爬取与抓取框架
 - [MediaCrawler](https://github.com/NanmiCoder/MediaCrawler) 自媒体平台爬虫
@@ -110,6 +113,8 @@
 
 - [json\_repair](https://github.com/mangiucugna/json_repair) 可修复来自大语言模型、接口、日志与用户输入的格式错误 JSON
 - [redis](https://github.com/redis/redis-py) Redis 官方 Python 客户端
+- [Psycopg](https://github.com/psycopg/psycopg) Python 的 PostgreSQL 数据库适配库
+- [asyncpg](https://github.com/MagicStack/asyncpg) 基于 asyncio 的高性能 PostgreSQL 客户端库
 - [honker](https://github.com/russellromney/honker) SQLite 扩展与绑定，兼容 Postgres 的 NOTIFY/LISTEN 机制，支持持久队列、数据流、发布订阅及任务调度器
 - [yfinance](https://github.com/ranaroussi/yfinance) 通过雅虎财经 API 下载市场行情数据
 - [czsc](https://github.com/waditu/czsc) 基于 Rust 与 Python 的缠论技术分析和量化研究工具，支持分型、笔与中枢识别、信号与交易策略组合、多周期分析、行情数据接入及 K 线可视化
